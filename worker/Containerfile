@@ -1,0 +1,15 @@
+# Etapa 1: compilacion y pruebas unitarias
+FROM docker.io/library/maven:3.9-eclipse-temurin-21 AS build
+WORKDIR /app
+COPY pom.xml .
+RUN mvn -B -q dependency:go-offline
+COPY src ./src
+RUN mvn -B -q package
+
+# Etapa 2: imagen de ejecucion minima, usuario sin privilegios
+FROM docker.io/library/eclipse-temurin:21-jre
+WORKDIR /app
+COPY --from=build /app/target/worker.jar /app/worker.jar
+RUN mkdir -p /shared && chmod 777 /shared
+USER 1000
+ENTRYPOINT ["java", "-jar", "/app/worker.jar"]

@@ -1,0 +1,631 @@
+﻿Iniciando worker-3 en modo UNSAFE con 3 hilos y 2 conexiones
+2026-12-10 03:27:59.903180 | STARTED   | worker-3     | main            | task=0    | threads=3
+2026-12-10 03:28:00.729957 | CLAIMED   | worker-3     | worker-3-t1     | task=3    | Lote 3: dato dato dato dato 
+2026-12-10 03:28:00.732828 | CLAIMED   | worker-3     | worker-3-t3     | task=3    | Lote 3: dato dato dato dato 
+2026-12-10 03:28:00.756659 | CLAIMED   | worker-3     | worker-3-t2     | task=4    | Lote 4: dato dato dato dato dato 
+2026-12-10 03:28:00.957127 | RECORDED  | worker-3     | worker-3-t1     | task=3    | result_id=7 words=6 chars=28 sha256=98177978ddac
+2026-12-10 03:28:01.078024 | RECORDED  | worker-3     | worker-3-t2     | task=4    | result_id=11 words=7 chars=33 sha256=65edd71533d4
+2026-12-10 03:28:01.128142 | RECORDED  | worker-3     | worker-3-t3     | task=3    | result_id=12 words=6 chars=28 sha256=98177978ddac
+2026-12-10 03:28:01.132459 | CLAIMED   | worker-3     | worker-3-t1     | task=6    | Lote 6: dato dato dato dato dato dato dato 
+2026-12-10 03:28:01.256572 | CLAIMED   | worker-3     | worker-3-t3     | task=7    | Lote 7: dato 
+2026-12-10 03:28:01.265888 | CLAIMED   | worker-3     | worker-3-t2     | task=7    | Lote 7: dato 
+2026-12-10 03:28:01.406416 | RECORDED  | worker-3     | worker-3-t1     | task=6    | result_id=17 words=9 chars=43 sha256=d7fb55da3efa
+2026-12-10 03:28:01.518121 | CLAIMED   | worker-3     | worker-3-t1     | task=9    | Lote 9: dato dato dato 
+2026-12-10 03:28:01.552790 | RECORDED  | worker-3     | worker-3-t3     | task=7    | result_id=21 words=3 chars=13 sha256=2b7040a096d7
+2026-12-10 03:28:01.606347 | RECORDED  | worker-3     | worker-3-t2     | task=7    | result_id=25 words=3 chars=13 sha256=2b7040a096d7
+2026-12-10 03:28:01.688474 | CLAIMED   | worker-3     | worker-3-t3     | task=10   | Lote 10: dato dato dato dato 
+2026-12-10 03:28:01.692830 | CLAIMED   | worker-3     | worker-3-t2     | task=10   | Lote 10: dato dato dato dato 
+2026-12-10 03:28:01.873768 | RECORDED  | worker-3     | worker-3-t1     | task=9    | result_id=33 words=5 chars=23 sha256=aea78756d4a5
+2026-12-10 03:28:01.922270 | RECORDED  | worker-3     | worker-3-t3     | task=10   | result_id=38 words=6 chars=29 sha256=4e6416938d00
+2026-12-10 03:28:01.959131 | CLAIMED   | worker-3     | worker-3-t1     | task=13   | Lote 13: dato dato dato dato dato dato dato 
+2026-12-10 03:28:01.989493 | CLAIMED   | worker-3     | worker-3-t3     | task=14   | Lote 14: dato 
+2026-12-10 03:28:02.034076 | RECORDED  | worker-3     | worker-3-t2     | task=10   | result_id=41 words=6 chars=29 sha256=4e6416938d00
+2026-12-10 03:28:02.100755 | RECORDED  | worker-3     | worker-3-t1     | task=13   | result_id=45 words=9 chars=44 sha256=cc1268120a37
+2026-12-10 03:28:02.110337 | CLAIMED   | worker-3     | worker-3-t2     | task=16   | Lote 16: dato dato dato 
+2026-12-10 03:28:02.179399 | CLAIMED   | worker-3     | worker-3-t1     | task=17   | Lote 17: dato dato dato dato 
+2026-12-10 03:28:02.272958 | RECORDED  | worker-3     | worker-3-t2     | task=16   | result_id=52 words=5 chars=24 sha256=dab2f668b21b
+2026-12-10 03:28:02.312036 | RECORDED  | worker-3     | worker-3-t3     | task=14   | result_id=55 words=3 chars=14 sha256=80256c227b6e
+2026-12-10 03:28:02.344132 | RECORDED  | worker-3     | worker-3-t1     | task=17   | result_id=58 words=6 chars=29 sha256=ad81e33bf26b
+2026-12-10 03:28:02.354305 | CLAIMED   | worker-3     | worker-3-t2     | task=20   | Lote 20: dato dato dato dato dato dato dato 
+2026-12-10 03:28:02.392604 | CLAIMED   | worker-3     | worker-3-t3     | task=20   | Lote 20: dato dato dato dato dato dato dato 
+2026-12-10 03:28:02.452627 | CLAIMED   | worker-3     | worker-3-t1     | task=21   | Lote 21: dato 
+2026-12-10 03:28:02.643746 | RECORDED  | worker-3     | worker-3-t3     | task=20   | result_id=68 words=9 chars=44 sha256=aa9f72625ad7
+2026-12-10 03:28:02.654137 | RECORDED  | worker-3     | worker-3-t2     | task=20   | result_id=69 words=9 chars=44 sha256=aa9f72625ad7
+2026-12-10 03:28:02.696710 | RECORDED  | worker-3     | worker-3-t1     | task=21   | result_id=70 words=3 chars=14 sha256=77db5bf6ac0d
+2026-12-10 03:28:02.750931 | CLAIMED   | worker-3     | worker-3-t3     | task=25   | Lote 25: dato dato dato dato dato 
+2026-12-10 03:28:02.754306 | CLAIMED   | worker-3     | worker-3-t2     | task=25   | Lote 25: dato dato dato dato dato 
+2026-12-10 03:28:02.785192 | CLAIMED   | worker-3     | worker-3-t1     | task=26   | Lote 26: dato dato dato dato dato dato 
+2026-12-10 03:28:03.004403 | RECORDED  | worker-3     | worker-3-t3     | task=25   | result_id=83 words=7 chars=34 sha256=5ce6f6bab099
+2026-12-10 03:28:03.048768 | RECORDED  | worker-3     | worker-3-t2     | task=25   | result_id=85 words=7 chars=34 sha256=5ce6f6bab099
+2026-12-10 03:28:03.089439 | CLAIMED   | worker-3     | worker-3-t3     | task=29   | Lote 29: dato dato 
+2026-12-10 03:28:03.115153 | CLAIMED   | worker-3     | worker-3-t2     | task=29   | Lote 29: dato dato 
+2026-12-10 03:28:03.117805 | RECORDED  | worker-3     | worker-3-t1     | task=26   | result_id=88 words=8 chars=39 sha256=a2a8d5ff1134
+2026-12-10 03:28:03.201055 | CLAIMED   | worker-3     | worker-3-t1     | task=30   | Lote 30: dato dato dato 
+2026-12-10 03:28:03.326732 | RECORDED  | worker-3     | worker-3-t2     | task=29   | result_id=98 words=4 chars=19 sha256=6f421c41cfab
+2026-12-10 03:28:03.386834 | RECORDED  | worker-3     | worker-3-t3     | task=29   | result_id=100 words=4 chars=19 sha256=6f421c41cfab
+2026-12-10 03:28:03.423612 | CLAIMED   | worker-3     | worker-3-t2     | task=34   | Lote 34: dato dato dato dato dato dato dato 
+2026-12-10 03:28:03.462368 | CLAIMED   | worker-3     | worker-3-t3     | task=34   | Lote 34: dato dato dato dato dato dato dato 
+2026-12-10 03:28:03.510673 | RECORDED  | worker-3     | worker-3-t1     | task=30   | result_id=105 words=5 chars=24 sha256=339ac1327f35
+2026-12-10 03:28:03.557808 | RECORDED  | worker-3     | worker-3-t2     | task=34   | result_id=108 words=9 chars=44 sha256=5775f59e8c38
+2026-12-10 03:28:03.605686 | CLAIMED   | worker-3     | worker-3-t1     | task=36   | Lote 36: dato dato 
+2026-12-10 03:28:03.649171 | CLAIMED   | worker-3     | worker-3-t2     | task=37   | Lote 37: dato dato dato 
+2026-12-10 03:28:03.759832 | RECORDED  | worker-3     | worker-3-t3     | task=34   | result_id=116 words=9 chars=44 sha256=5775f59e8c38
+2026-12-10 03:28:03.830464 | CLAIMED   | worker-3     | worker-3-t3     | task=41   | Lote 41: dato dato dato dato dato dato dato 
+2026-12-10 03:28:03.869916 | RECORDED  | worker-3     | worker-3-t2     | task=37   | result_id=121 words=5 chars=24 sha256=559935c13808
+2026-12-10 03:28:03.951215 | CLAIMED   | worker-3     | worker-3-t2     | task=43   | Lote 43: dato dato 
+2026-12-10 03:28:03.952593 | RECORDED  | worker-3     | worker-3-t1     | task=36   | result_id=126 words=4 chars=19 sha256=03deb028c91a
+2026-12-10 03:28:04.024980 | CLAIMED   | worker-3     | worker-3-t1     | task=44   | Lote 44: dato dato dato 
+2026-12-10 03:28:04.116676 | RECORDED  | worker-3     | worker-3-t3     | task=41   | result_id=132 words=9 chars=44 sha256=d8791cfcf27a
+2026-12-10 03:28:04.211174 | RECORDED  | worker-3     | worker-3-t2     | task=43   | result_id=137 words=4 chars=19 sha256=560b2ebe9dd6
+2026-12-10 03:28:04.220321 | CLAIMED   | worker-3     | worker-3-t3     | task=46   | Lote 46: dato dato dato dato dato 
+2026-12-10 03:28:04.281057 | CLAIMED   | worker-3     | worker-3-t2     | task=47   | Lote 47: dato dato dato dato dato dato 
+2026-12-10 03:28:04.327040 | RECORDED  | worker-3     | worker-3-t1     | task=44   | result_id=141 words=5 chars=24 sha256=aa3e69a6efc8
+2026-12-10 03:28:04.410660 | CLAIMED   | worker-3     | worker-3-t1     | task=48   | Lote 48: dato dato dato dato dato dato dato 
+2026-12-10 03:28:04.492337 | RECORDED  | worker-3     | worker-3-t2     | task=47   | result_id=149 words=8 chars=39 sha256=8c693c2f2af1
+2026-12-10 03:28:04.560579 | RECORDED  | worker-3     | worker-3-t3     | task=46   | result_id=154 words=7 chars=34 sha256=edfc3091abce
+2026-12-10 03:28:04.572296 | CLAIMED   | worker-3     | worker-3-t2     | task=50   | Lote 50: dato dato 
+2026-12-10 03:28:04.628855 | CLAIMED   | worker-3     | worker-3-t3     | task=52   | Lote 52: dato dato dato dato 
+2026-12-10 03:28:04.703823 | RECORDED  | worker-3     | worker-3-t1     | task=48   | result_id=159 words=9 chars=44 sha256=8ed5582ca0e3
+2026-12-10 03:28:04.765328 | CLAIMED   | worker-3     | worker-3-t1     | task=54   | Lote 54: dato dato dato dato dato dato 
+2026-12-10 03:28:04.836775 | RECORDED  | worker-3     | worker-3-t2     | task=50   | result_id=167 words=4 chars=19 sha256=3133adf385cc
+2026-12-10 03:28:04.919965 | RECORDED  | worker-3     | worker-3-t3     | task=52   | result_id=170 words=6 chars=29 sha256=6219915f9099
+2026-12-10 03:28:04.930997 | CLAIMED   | worker-3     | worker-3-t2     | task=56   | Lote 56: dato 
+2026-12-10 03:28:05.012288 | CLAIMED   | worker-3     | worker-3-t3     | task=57   | Lote 57: dato dato 
+2026-12-10 03:28:05.032113 | RECORDED  | worker-3     | worker-3-t1     | task=54   | result_id=174 words=8 chars=39 sha256=5e94ab4d5506
+2026-12-10 03:28:05.113900 | CLAIMED   | worker-3     | worker-3-t1     | task=59   | Lote 59: dato dato dato dato 
+2026-12-10 03:28:05.172620 | RECORDED  | worker-3     | worker-3-t2     | task=56   | result_id=182 words=3 chars=14 sha256=e3ab590f7d9b
+2026-12-10 03:28:05.253512 | CLAIMED   | worker-3     | worker-3-t2     | task=61   | Lote 61: dato dato dato dato dato dato 
+2026-12-10 03:28:05.254755 | RECORDED  | worker-3     | worker-3-t3     | task=57   | result_id=185 words=4 chars=19 sha256=6941affd7709
+2026-12-10 03:28:05.328530 | CLAIMED   | worker-3     | worker-3-t3     | task=63   | Lote 63: dato 
+2026-12-10 03:28:05.358973 | RECORDED  | worker-3     | worker-3-t1     | task=59   | result_id=190 words=6 chars=29 sha256=e7ccae22710c
+2026-12-10 03:28:05.427970 | CLAIMED   | worker-3     | worker-3-t1     | task=64   | Lote 64: dato dato 
+2026-12-10 03:28:05.544551 | RECORDED  | worker-3     | worker-3-t2     | task=61   | result_id=198 words=8 chars=39 sha256=3947eec3dbe5
+2026-12-10 03:28:05.573923 | RECORDED  | worker-3     | worker-3-t3     | task=63   | result_id=201 words=3 chars=14 sha256=88f2b626ce7b
+2026-12-10 03:28:05.609772 | RECORDED  | worker-3     | worker-3-t1     | task=64   | result_id=204 words=4 chars=19 sha256=ab0e18792e04
+2026-12-10 03:28:05.620649 | CLAIMED   | worker-3     | worker-3-t2     | task=67   | Lote 67: dato dato dato dato dato 
+2026-12-10 03:28:05.653762 | CLAIMED   | worker-3     | worker-3-t3     | task=67   | Lote 67: dato dato dato dato dato 
+2026-12-10 03:28:05.673598 | CLAIMED   | worker-3     | worker-3-t1     | task=68   | Lote 68: dato dato dato dato dato dato 
+2026-12-10 03:28:05.754230 | RECORDED  | worker-3     | worker-3-t2     | task=67   | result_id=209 words=7 chars=34 sha256=0ccbf7d07207
+2026-12-10 03:28:05.837826 | CLAIMED   | worker-3     | worker-3-t2     | task=70   | Lote 70: dato 
+2026-12-10 03:28:05.850031 | RECORDED  | worker-3     | worker-3-t3     | task=67   | result_id=215 words=7 chars=34 sha256=0ccbf7d07207
+2026-12-10 03:28:05.933048 | CLAIMED   | worker-3     | worker-3-t3     | task=72   | Lote 72: dato dato dato 
+2026-12-10 03:28:05.966623 | RECORDED  | worker-3     | worker-3-t1     | task=68   | result_id=221 words=8 chars=39 sha256=1f8f886244f5
+2026-12-10 03:28:06.042643 | CLAIMED   | worker-3     | worker-3-t1     | task=73   | Lote 73: dato dato dato dato 
+2026-12-10 03:28:06.129966 | RECORDED  | worker-3     | worker-3-t3     | task=72   | result_id=228 words=5 chars=24 sha256=e47a132991d1
+2026-12-10 03:28:06.135504 | RECORDED  | worker-3     | worker-3-t2     | task=70   | result_id=229 words=3 chars=14 sha256=cb6c1e96a63a
+2026-12-10 03:28:06.195328 | CLAIMED   | worker-3     | worker-3-t3     | task=76   | Lote 76: dato dato dato dato dato dato dato 
+2026-12-10 03:28:06.203473 | CLAIMED   | worker-3     | worker-3-t2     | task=77   | Lote 77: dato 
+2026-12-10 03:28:06.323305 | RECORDED  | worker-3     | worker-3-t1     | task=73   | result_id=238 words=6 chars=29 sha256=a70b46cc8f18
+2026-12-10 03:28:06.395106 | CLAIMED   | worker-3     | worker-3-t1     | task=80   | Lote 80: dato dato dato dato 
+2026-12-10 03:28:06.465005 | RECORDED  | worker-3     | worker-3-t3     | task=76   | result_id=244 words=9 chars=44 sha256=20c907d63c3b
+2026-12-10 03:28:06.485860 | RECORDED  | worker-3     | worker-3-t2     | task=77   | result_id=245 words=3 chars=14 sha256=b5280fe668b0
+2026-12-10 03:28:06.537252 | CLAIMED   | worker-3     | worker-3-t3     | task=82   | Lote 82: dato dato dato dato dato dato 
+2026-12-10 03:28:06.557168 | CLAIMED   | worker-3     | worker-3-t2     | task=82   | Lote 82: dato dato dato dato dato dato 
+2026-12-10 03:28:06.622304 | RECORDED  | worker-3     | worker-3-t1     | task=80   | result_id=252 words=6 chars=29 sha256=7ca090859c1d
+2026-12-10 03:28:06.693976 | CLAIMED   | worker-3     | worker-3-t1     | task=84   | Lote 84: dato 
+2026-12-10 03:28:06.817325 | RECORDED  | worker-3     | worker-3-t2     | task=82   | result_id=261 words=8 chars=39 sha256=801c0fd2c252
+2026-12-10 03:28:06.844467 | RECORDED  | worker-3     | worker-3-t3     | task=82   | result_id=263 words=8 chars=39 sha256=801c0fd2c252
+2026-12-10 03:28:06.912396 | RECORDED  | worker-3     | worker-3-t1     | task=84   | result_id=267 words=3 chars=14 sha256=cba25c68aeff
+2026-12-10 03:28:06.916037 | CLAIMED   | worker-3     | worker-3-t2     | task=88   | Lote 88: dato dato dato dato dato 
+2026-12-10 03:28:06.955800 | CLAIMED   | worker-3     | worker-3-t3     | task=88   | Lote 88: dato dato dato dato dato 
+2026-12-10 03:28:07.018790 | CLAIMED   | worker-3     | worker-3-t1     | task=89   | Lote 89: dato dato dato dato dato dato 
+2026-12-10 03:28:07.135781 | RECORDED  | worker-3     | worker-3-t3     | task=88   | result_id=276 words=7 chars=34 sha256=ae5235e7dcd4
+2026-12-10 03:28:07.239301 | CLAIMED   | worker-3     | worker-3-t3     | task=93   | Lote 93: dato dato dato 
+2026-12-10 03:28:07.242789 | RECORDED  | worker-3     | worker-3-t1     | task=89   | result_id=280 words=8 chars=39 sha256=92d9eb29bb81
+2026-12-10 03:28:07.262166 | RECORDED  | worker-3     | worker-3-t2     | task=88   | result_id=283 words=7 chars=34 sha256=ae5235e7dcd4
+2026-12-10 03:28:07.327277 | CLAIMED   | worker-3     | worker-3-t1     | task=94   | Lote 94: dato dato dato dato 
+2026-12-10 03:28:07.380170 | CLAIMED   | worker-3     | worker-3-t2     | task=95   | Lote 95: dato dato dato dato dato 
+2026-12-10 03:28:07.447984 | RECORDED  | worker-3     | worker-3-t3     | task=93   | result_id=288 words=5 chars=24 sha256=0b19ffd8ad74
+2026-12-10 03:28:07.455606 | RECORDED  | worker-3     | worker-3-t1     | task=94   | result_id=289 words=6 chars=29 sha256=04f3c809488c
+2026-12-10 03:28:07.522744 | CLAIMED   | worker-3     | worker-3-t3     | task=97   | Lote 97: dato dato dato dato dato dato dato 
+2026-12-10 03:28:07.539378 | CLAIMED   | worker-3     | worker-3-t1     | task=97   | Lote 97: dato dato dato dato dato dato dato 
+2026-12-10 03:28:07.650173 | RECORDED  | worker-3     | worker-3-t2     | task=95   | result_id=299 words=7 chars=34 sha256=af09727d41e0
+2026-12-10 03:28:07.729017 | RECORDED  | worker-3     | worker-3-t1     | task=97   | result_id=302 words=9 chars=44 sha256=00d29af235a4
+2026-12-10 03:28:07.734948 | CLAIMED   | worker-3     | worker-3-t2     | task=100  | Lote 100: dato dato dato 
+2026-12-10 03:28:07.802027 | CLAIMED   | worker-3     | worker-3-t1     | task=101  | Lote 101: dato dato dato dato 
+2026-12-10 03:28:07.859555 | RECORDED  | worker-3     | worker-3-t3     | task=97   | result_id=310 words=9 chars=44 sha256=00d29af235a4
+2026-12-10 03:28:07.966033 | CLAIMED   | worker-3     | worker-3-t3     | task=104  | Lote 104: dato dato dato dato dato dato dato 
+2026-12-10 03:28:07.993762 | RECORDED  | worker-3     | worker-3-t2     | task=100  | result_id=315 words=5 chars=25 sha256=0e2a20577d43
+2026-12-10 03:28:08.033086 | RECORDED  | worker-3     | worker-3-t1     | task=101  | result_id=316 words=6 chars=30 sha256=640ceaa90aba
+2026-12-10 03:28:08.064279 | CLAIMED   | worker-3     | worker-3-t2     | task=105  | Lote 105: dato 
+2026-12-10 03:28:08.138330 | CLAIMED   | worker-3     | worker-3-t1     | task=106  | Lote 106: dato dato 
+2026-12-10 03:28:08.217355 | RECORDED  | worker-3     | worker-3-t3     | task=104  | result_id=326 words=9 chars=45 sha256=274f50cf4bf1
+2026-12-10 03:28:08.276117 | CLAIMED   | worker-3     | worker-3-t3     | task=108  | Lote 108: dato dato dato dato 
+2026-12-10 03:28:08.286463 | RECORDED  | worker-3     | worker-3-t2     | task=105  | result_id=327 words=3 chars=15 sha256=c8e8b324869d
+2026-12-10 03:28:08.353521 | CLAIMED   | worker-3     | worker-3-t2     | task=109  | Lote 109: dato dato dato dato dato 
+2026-12-10 03:28:08.380498 | RECORDED  | worker-3     | worker-3-t1     | task=106  | result_id=333 words=4 chars=20 sha256=699b1a490efa
+2026-12-10 03:28:08.441943 | CLAIMED   | worker-3     | worker-3-t1     | task=110  | Lote 110: dato dato dato dato dato dato 
+2026-12-10 03:28:08.586825 | RECORDED  | worker-3     | worker-3-t3     | task=108  | result_id=343 words=6 chars=30 sha256=bc9c0656be38
+2026-12-10 03:28:08.590085 | RECORDED  | worker-3     | worker-3-t2     | task=109  | result_id=344 words=7 chars=35 sha256=05f310c4f4b8
+2026-12-10 03:28:08.648286 | CLAIMED   | worker-3     | worker-3-t3     | task=113  | Lote 113: dato dato 
+2026-12-10 03:28:08.650113 | CLAIMED   | worker-3     | worker-3-t2     | task=113  | Lote 113: dato dato 
+2026-12-10 03:28:08.665882 | RECORDED  | worker-3     | worker-3-t1     | task=110  | result_id=348 words=8 chars=40 sha256=c982918eb2f4
+2026-12-10 03:28:08.729309 | CLAIMED   | worker-3     | worker-3-t1     | task=114  | Lote 114: dato dato dato 
+2026-12-10 03:28:08.846206 | RECORDED  | worker-3     | worker-3-t2     | task=113  | result_id=357 words=4 chars=20 sha256=602c562b61c8
+2026-12-10 03:28:08.889349 | RECORDED  | worker-3     | worker-3-t3     | task=113  | result_id=359 words=4 chars=20 sha256=602c562b61c8
+2026-12-10 03:28:08.915148 | CLAIMED   | worker-3     | worker-3-t2     | task=118  | Lote 118: dato dato dato dato dato dato dato 
+2026-12-10 03:28:08.972872 | CLAIMED   | worker-3     | worker-3-t3     | task=119  | Lote 119: dato 
+2026-12-10 03:28:09.028237 | RECORDED  | worker-3     | worker-3-t1     | task=114  | result_id=364 words=5 chars=25 sha256=7b7f6cdcd5db
+2026-12-10 03:28:09.110729 | CLAIMED   | worker-3     | worker-3-t1     | task=121  | Lote 121: dato dato dato 
+2026-12-10 03:28:09.133733 | RECORDED  | worker-3     | worker-3-t2     | task=118  | result_id=372 words=9 chars=45 sha256=af59e223222a
+2026-12-10 03:28:09.224518 | CLAIMED   | worker-3     | worker-3-t2     | task=123  | Lote 123: dato dato dato dato dato 
+2026-12-10 03:28:09.256124 | RECORDED  | worker-3     | worker-3-t3     | task=119  | result_id=375 words=3 chars=15 sha256=f9f9ee0c843a
+2026-12-10 03:28:09.278448 | RECORDED  | worker-3     | worker-3-t1     | task=121  | result_id=376 words=5 chars=25 sha256=13f2ef2fc8f0
+2026-12-10 03:28:09.329185 | CLAIMED   | worker-3     | worker-3-t3     | task=125  | Lote 125: dato dato dato dato dato dato dato 
+2026-12-10 03:28:09.344882 | CLAIMED   | worker-3     | worker-3-t1     | task=125  | Lote 125: dato dato dato dato dato dato dato 
+2026-12-10 03:28:09.403665 | RECORDED  | worker-3     | worker-3-t2     | task=123  | result_id=382 words=7 chars=35 sha256=d448987dc385
+2026-12-10 03:28:09.466010 | CLAIMED   | worker-3     | worker-3-t2     | task=126  | Lote 126: dato 
+2026-12-10 03:28:09.617301 | RECORDED  | worker-3     | worker-3-t3     | task=125  | result_id=392 words=9 chars=45 sha256=93145aa3f5c9
+2026-12-10 03:28:09.658461 | RECORDED  | worker-3     | worker-3-t2     | task=126  | result_id=396 words=3 chars=15 sha256=c23ee631478c
+2026-12-10 03:28:09.661932 | RECORDED  | worker-3     | worker-3-t1     | task=125  | result_id=395 words=9 chars=45 sha256=93145aa3f5c9
+2026-12-10 03:28:09.688805 | CLAIMED   | worker-3     | worker-3-t3     | task=129  | Lote 129: dato dato dato dato 
+2026-12-10 03:28:09.723229 | CLAIMED   | worker-3     | worker-3-t2     | task=130  | Lote 130: dato dato dato dato dato 
+2026-12-10 03:28:09.750389 | CLAIMED   | worker-3     | worker-3-t1     | task=130  | Lote 130: dato dato dato dato dato 
+2026-12-10 03:28:09.961672 | RECORDED  | worker-3     | worker-3-t3     | task=129  | result_id=411 words=6 chars=30 sha256=c5bcafac6725
+2026-12-10 03:28:10.003854 | RECORDED  | worker-3     | worker-3-t1     | task=130  | result_id=413 words=7 chars=35 sha256=6785a3525caf
+2026-12-10 03:28:10.033704 | RECORDED  | worker-3     | worker-3-t2     | task=130  | result_id=414 words=7 chars=35 sha256=6785a3525caf
+2026-12-10 03:28:10.062807 | CLAIMED   | worker-3     | worker-3-t3     | task=134  | Lote 134: dato dato 
+2026-12-10 03:28:10.124692 | CLAIMED   | worker-3     | worker-3-t1     | task=135  | Lote 135: dato dato dato 
+2026-12-10 03:28:10.147530 | CLAIMED   | worker-3     | worker-3-t2     | task=135  | Lote 135: dato dato dato 
+2026-12-10 03:28:10.338837 | RECORDED  | worker-3     | worker-3-t3     | task=134  | result_id=426 words=4 chars=20 sha256=9e53a9eeccb5
+2026-12-10 03:28:10.365573 | RECORDED  | worker-3     | worker-3-t2     | task=135  | result_id=428 words=5 chars=25 sha256=6149d856c7b4
+2026-12-10 03:28:10.407164 | CLAIMED   | worker-3     | worker-3-t3     | task=139  | Lote 139: dato dato dato dato dato dato dato 
+2026-12-10 03:28:10.428861 | CLAIMED   | worker-3     | worker-3-t2     | task=139  | Lote 139: dato dato dato dato dato dato dato 
+2026-12-10 03:28:10.478259 | RECORDED  | worker-3     | worker-3-t1     | task=135  | result_id=434 words=5 chars=25 sha256=6149d856c7b4
+2026-12-10 03:28:10.544049 | CLAIMED   | worker-3     | worker-3-t1     | task=141  | Lote 141: dato dato 
+2026-12-10 03:28:10.585009 | RECORDED  | worker-3     | worker-3-t2     | task=139  | result_id=438 words=9 chars=45 sha256=8791650f1d08
+2026-12-10 03:28:10.662129 | CLAIMED   | worker-3     | worker-3-t2     | task=143  | Lote 143: dato dato dato dato 
+2026-12-10 03:28:10.689785 | RECORDED  | worker-3     | worker-3-t3     | task=139  | result_id=444 words=9 chars=45 sha256=8791650f1d08
+2026-12-10 03:28:10.760779 | CLAIMED   | worker-3     | worker-3-t3     | task=144  | Lote 144: dato dato dato dato dato 
+2026-12-10 03:28:10.793918 | RECORDED  | worker-3     | worker-3-t1     | task=141  | result_id=449 words=4 chars=20 sha256=2990e56e577e
+2026-12-10 03:28:10.855189 | CLAIMED   | worker-3     | worker-3-t1     | task=146  | Lote 146: dato dato dato dato dato dato dato 
+2026-12-10 03:28:10.973997 | RECORDED  | worker-3     | worker-3-t3     | task=144  | result_id=457 words=7 chars=35 sha256=1f8c425e121f
+2026-12-10 03:28:10.976637 | RECORDED  | worker-3     | worker-3-t2     | task=143  | result_id=458 words=6 chars=30 sha256=13ec10453508
+2026-12-10 03:28:11.083452 | CLAIMED   | worker-3     | worker-3-t3     | task=149  | Lote 149: dato dato dato 
+2026-12-10 03:28:11.114456 | CLAIMED   | worker-3     | worker-3-t2     | task=149  | Lote 149: dato dato dato 
+2026-12-10 03:28:11.169885 | RECORDED  | worker-3     | worker-3-t1     | task=146  | result_id=464 words=9 chars=45 sha256=4840969df22d
+2026-12-10 03:28:11.279466 | CLAIMED   | worker-3     | worker-3-t1     | task=152  | Lote 152: dato dato dato dato dato dato 
+2026-12-10 03:28:11.315881 | RECORDED  | worker-3     | worker-3-t3     | task=149  | result_id=473 words=5 chars=25 sha256=ffb8e06adc08
+2026-12-10 03:28:11.383791 | CLAIMED   | worker-3     | worker-3-t3     | task=154  | Lote 154: dato 
+2026-12-10 03:28:11.394516 | RECORDED  | worker-3     | worker-3-t2     | task=149  | result_id=475 words=5 chars=25 sha256=ffb8e06adc08
+2026-12-10 03:28:11.456804 | CLAIMED   | worker-3     | worker-3-t2     | task=155  | Lote 155: dato dato 
+2026-12-10 03:28:11.536770 | RECORDED  | worker-3     | worker-3-t1     | task=152  | result_id=483 words=8 chars=40 sha256=f65b750d3811
+2026-12-10 03:28:11.607878 | CLAIMED   | worker-3     | worker-3-t1     | task=157  | Lote 157: dato dato dato dato 
+2026-12-10 03:28:11.632008 | RECORDED  | worker-3     | worker-3-t3     | task=154  | result_id=488 words=3 chars=15 sha256=836b8fe9f507
+2026-12-10 03:28:11.698656 | CLAIMED   | worker-3     | worker-3-t3     | task=158  | Lote 158: dato dato dato dato dato 
+2026-12-10 03:28:11.699950 | RECORDED  | worker-3     | worker-3-t2     | task=155  | result_id=492 words=4 chars=20 sha256=9b4eed46dba9
+2026-12-10 03:28:11.785468 | CLAIMED   | worker-3     | worker-3-t2     | task=160  | Lote 160: dato dato dato dato dato dato dato 
+2026-12-10 03:28:11.859499 | RECORDED  | worker-3     | worker-3-t1     | task=157  | result_id=495 words=6 chars=30 sha256=c9d3cf54a2bb
+2026-12-10 03:28:11.923519 | CLAIMED   | worker-3     | worker-3-t1     | task=162  | Lote 162: dato dato 
+2026-12-10 03:28:12.003851 | RECORDED  | worker-3     | worker-3-t3     | task=158  | result_id=504 words=7 chars=35 sha256=a1b1b5008dd8
+2026-12-10 03:28:12.005385 | RECORDED  | worker-3     | worker-3-t2     | task=160  | result_id=505 words=9 chars=45 sha256=646e2317421c
+2026-12-10 03:28:12.080690 | CLAIMED   | worker-3     | worker-3-t2     | task=164  | Lote 164: dato dato dato dato 
+2026-12-10 03:28:12.083334 | CLAIMED   | worker-3     | worker-3-t3     | task=164  | Lote 164: dato dato dato dato 
+2026-12-10 03:28:12.221692 | RECORDED  | worker-3     | worker-3-t1     | task=162  | result_id=512 words=4 chars=20 sha256=ffd23b6f97c1
+2026-12-10 03:28:12.252695 | RECORDED  | worker-3     | worker-3-t3     | task=164  | result_id=514 words=6 chars=30 sha256=322fe98cfe2f
+2026-12-10 03:28:12.295674 | CLAIMED   | worker-3     | worker-3-t1     | task=167  | Lote 167: dato dato dato dato dato dato dato 
+2026-12-10 03:28:12.325763 | CLAIMED   | worker-3     | worker-3-t3     | task=167  | Lote 167: dato dato dato dato dato dato dato 
+2026-12-10 03:28:12.366075 | RECORDED  | worker-3     | worker-3-t2     | task=164  | result_id=520 words=6 chars=30 sha256=322fe98cfe2f
+2026-12-10 03:28:12.434245 | CLAIMED   | worker-3     | worker-3-t2     | task=169  | Lote 169: dato dato 
+2026-12-10 03:28:12.548924 | RECORDED  | worker-3     | worker-3-t3     | task=167  | result_id=531 words=9 chars=45 sha256=31ee99cd3aab
+2026-12-10 03:28:12.600561 | RECORDED  | worker-3     | worker-3-t1     | task=167  | result_id=532 words=9 chars=45 sha256=31ee99cd3aab
+2026-12-10 03:28:12.612677 | RECORDED  | worker-3     | worker-3-t2     | task=169  | result_id=533 words=4 chars=20 sha256=3f17077fd4fc
+2026-12-10 03:28:12.624309 | CLAIMED   | worker-3     | worker-3-t3     | task=172  | Lote 172: dato dato dato dato dato 
+2026-12-10 03:28:12.676521 | CLAIMED   | worker-3     | worker-3-t1     | task=173  | Lote 173: dato dato dato dato dato dato 
+2026-12-10 03:28:12.691457 | CLAIMED   | worker-3     | worker-3-t2     | task=173  | Lote 173: dato dato dato dato dato dato 
+2026-12-10 03:28:12.879568 | RECORDED  | worker-3     | worker-3-t3     | task=172  | result_id=542 words=7 chars=35 sha256=6a10f33bd47c
+2026-12-10 03:28:12.938838 | CLAIMED   | worker-3     | worker-3-t3     | task=177  | Lote 177: dato dato dato 
+2026-12-10 03:28:12.988182 | RECORDED  | worker-3     | worker-3-t1     | task=173  | result_id=549 words=8 chars=40 sha256=394d780b10fa
+2026-12-10 03:28:12.998165 | RECORDED  | worker-3     | worker-3-t2     | task=173  | result_id=550 words=8 chars=40 sha256=394d780b10fa
+2026-12-10 03:28:13.055223 | CLAIMED   | worker-3     | worker-3-t1     | task=179  | Lote 179: dato dato dato dato dato 
+2026-12-10 03:28:13.074988 | CLAIMED   | worker-3     | worker-3-t2     | task=179  | Lote 179: dato dato dato dato dato 
+2026-12-10 03:28:13.110789 | RECORDED  | worker-3     | worker-3-t3     | task=177  | result_id=556 words=5 chars=25 sha256=ae0e0eec70f7
+2026-12-10 03:28:13.167576 | CLAIMED   | worker-3     | worker-3-t3     | task=181  | Lote 181: dato dato dato dato dato dato dato 
+2026-12-10 03:28:13.189560 | RECORDED  | worker-3     | worker-3-t1     | task=179  | result_id=558 words=7 chars=35 sha256=e6eab6d85a16
+2026-12-10 03:28:13.253324 | CLAIMED   | worker-3     | worker-3-t1     | task=182  | Lote 182: dato 
+2026-12-10 03:28:13.264022 | RECORDED  | worker-3     | worker-3-t2     | task=179  | result_id=562 words=7 chars=35 sha256=e6eab6d85a16
+2026-12-10 03:28:13.353417 | CLAIMED   | worker-3     | worker-3-t2     | task=183  | Lote 183: dato dato 
+2026-12-10 03:28:13.457976 | RECORDED  | worker-3     | worker-3-t1     | task=182  | result_id=571 words=3 chars=15 sha256=7b7a33d3e24d
+2026-12-10 03:28:13.488467 | RECORDED  | worker-3     | worker-3-t3     | task=181  | result_id=573 words=9 chars=45 sha256=e771f7423c5e
+2026-12-10 03:28:13.527458 | CLAIMED   | worker-3     | worker-3-t1     | task=187  | Lote 187: dato dato dato dato dato dato 
+2026-12-10 03:28:13.554942 | CLAIMED   | worker-3     | worker-3-t3     | task=187  | Lote 187: dato dato dato dato dato dato 
+2026-12-10 03:28:13.591913 | RECORDED  | worker-3     | worker-3-t2     | task=183  | result_id=578 words=4 chars=20 sha256=f158460c7b32
+2026-12-10 03:28:13.658479 | CLAIMED   | worker-3     | worker-3-t2     | task=188  | Lote 188: dato dato dato dato dato dato dato 
+2026-12-10 03:28:13.749480 | RECORDED  | worker-3     | worker-3-t3     | task=187  | result_id=587 words=8 chars=40 sha256=e0a7b50048a8
+2026-12-10 03:28:13.806258 | RECORDED  | worker-3     | worker-3-t1     | task=187  | result_id=590 words=8 chars=40 sha256=e0a7b50048a8
+2026-12-10 03:28:13.841126 | CLAIMED   | worker-3     | worker-3-t3     | task=191  | Lote 191: dato dato dato 
+2026-12-10 03:28:13.870201 | CLAIMED   | worker-3     | worker-3-t1     | task=192  | Lote 192: dato dato dato dato 
+2026-12-10 03:28:13.923362 | RECORDED  | worker-3     | worker-3-t2     | task=188  | result_id=594 words=9 chars=45 sha256=e299007e44bc
+2026-12-10 03:28:13.990699 | CLAIMED   | worker-3     | worker-3-t2     | task=194  | Lote 194: dato dato dato dato dato dato 
+2026-12-10 03:28:14.026275 | RECORDED  | worker-3     | worker-3-t3     | task=191  | result_id=600 words=5 chars=25 sha256=4e1f0ae653aa
+2026-12-10 03:28:14.097361 | CLAIMED   | worker-3     | worker-3-t3     | task=195  | Lote 195: dato dato dato dato dato dato dato 
+2026-12-10 03:28:14.160979 | RECORDED  | worker-3     | worker-3-t1     | task=192  | result_id=607 words=6 chars=30 sha256=ff7b93798314
+2026-12-10 03:28:14.228054 | CLAIMED   | worker-3     | worker-3-t1     | task=197  | Lote 197: dato dato 
+2026-12-10 03:28:14.276706 | RECORDED  | worker-3     | worker-3-t2     | task=194  | result_id=612 words=8 chars=40 sha256=67878e5e1ace
+2026-12-10 03:28:14.300679 | RECORDED  | worker-3     | worker-3-t3     | task=195  | result_id=615 words=9 chars=45 sha256=0719cf623f3b
+2026-12-10 03:28:14.353608 | CLAIMED   | worker-3     | worker-3-t2     | task=199  | Lote 199: dato dato dato dato 
+2026-12-10 03:28:14.367674 | CLAIMED   | worker-3     | worker-3-t3     | task=199  | Lote 199: dato dato dato dato 
+2026-12-10 03:28:14.427662 | RECORDED  | worker-3     | worker-3-t1     | task=197  | result_id=621 words=4 chars=20 sha256=13ade9c5b4d9
+2026-12-10 03:28:14.495157 | CLAIMED   | worker-3     | worker-3-t1     | task=202  | Lote 202: dato dato dato dato dato dato dato 
+2026-12-10 03:28:14.633333 | RECORDED  | worker-3     | worker-3-t2     | task=199  | result_id=628 words=6 chars=30 sha256=b1fcb95ee3b3
+2026-12-10 03:28:14.648352 | RECORDED  | worker-3     | worker-3-t3     | task=199  | result_id=629 words=6 chars=30 sha256=b1fcb95ee3b3
+2026-12-10 03:28:14.706875 | CLAIMED   | worker-3     | worker-3-t2     | task=205  | Lote 205: dato dato dato 
+2026-12-10 03:28:14.726209 | CLAIMED   | worker-3     | worker-3-t3     | task=205  | Lote 205: dato dato dato 
+2026-12-10 03:28:14.736019 | RECORDED  | worker-3     | worker-3-t1     | task=202  | result_id=639 words=9 chars=45 sha256=693964a86d90
+2026-12-10 03:28:14.831099 | CLAIMED   | worker-3     | worker-3-t1     | task=207  | Lote 207: dato dato dato dato dato 
+2026-12-10 03:28:14.959527 | RECORDED  | worker-3     | worker-3-t2     | task=205  | result_id=644 words=5 chars=25 sha256=80bb984f4266
+2026-12-10 03:28:15.026577 | CLAIMED   | worker-3     | worker-3-t2     | task=209  | Lote 209: dato dato dato dato dato dato dato 
+2026-12-10 03:28:15.085504 | RECORDED  | worker-3     | worker-3-t3     | task=205  | result_id=650 words=5 chars=25 sha256=80bb984f4266
+2026-12-10 03:28:15.144942 | RECORDED  | worker-3     | worker-3-t1     | task=207  | result_id=653 words=7 chars=35 sha256=f23bbe09c9a6
+2026-12-10 03:28:15.161008 | CLAIMED   | worker-3     | worker-3-t3     | task=211  | Lote 211: dato dato 
+2026-12-10 03:28:15.218083 | CLAIMED   | worker-3     | worker-3-t1     | task=212  | Lote 212: dato dato dato 
+2026-12-10 03:28:15.289681 | RECORDED  | worker-3     | worker-3-t2     | task=209  | result_id=660 words=9 chars=45 sha256=33afc97ba0aa
+2026-12-10 03:28:15.356145 | CLAIMED   | worker-3     | worker-3-t2     | task=215  | Lote 215: dato dato dato dato dato dato 
+2026-12-10 03:28:15.385762 | RECORDED  | worker-3     | worker-3-t1     | task=212  | result_id=664 words=5 chars=25 sha256=668735b4bc53
+2026-12-10 03:28:15.452132 | RECORDED  | worker-3     | worker-3-t3     | task=211  | result_id=668 words=4 chars=20 sha256=1f1bd975f1d0
+2026-12-10 03:28:15.461349 | CLAIMED   | worker-3     | worker-3-t1     | task=216  | Lote 216: dato dato dato dato dato dato dato 
+2026-12-10 03:28:15.490038 | RECORDED  | worker-3     | worker-3-t2     | task=215  | result_id=671 words=8 chars=40 sha256=bddafc30b1a1
+2026-12-10 03:28:15.528545 | CLAIMED   | worker-3     | worker-3-t3     | task=218  | Lote 218: dato dato 
+2026-12-10 03:28:15.561004 | CLAIMED   | worker-3     | worker-3-t2     | task=218  | Lote 218: dato dato 
+2026-12-10 03:28:15.766836 | RECORDED  | worker-3     | worker-3-t3     | task=218  | result_id=684 words=4 chars=20 sha256=97afc1b01f36
+2026-12-10 03:28:15.776710 | RECORDED  | worker-3     | worker-3-t1     | task=216  | result_id=685 words=9 chars=45 sha256=9c61ca2d66f1
+2026-12-10 03:28:15.821839 | RECORDED  | worker-3     | worker-3-t2     | task=218  | result_id=689 words=4 chars=20 sha256=97afc1b01f36
+2026-12-10 03:28:15.834486 | CLAIMED   | worker-3     | worker-3-t3     | task=222  | Lote 222: dato dato dato dato dato dato 
+2026-12-10 03:28:15.838348 | CLAIMED   | worker-3     | worker-3-t1     | task=222  | Lote 222: dato dato dato dato dato dato 
+2026-12-10 03:28:15.892113 | CLAIMED   | worker-3     | worker-3-t2     | task=223  | Lote 223: dato dato dato dato dato dato dato 
+2026-12-10 03:28:16.004398 | RECORDED  | worker-3     | worker-3-t3     | task=222  | result_id=698 words=8 chars=40 sha256=243ca7def354
+2026-12-10 03:28:16.065314 | CLAIMED   | worker-3     | worker-3-t3     | task=226  | Lote 226: dato dato dato 
+2026-12-10 03:28:16.092830 | RECORDED  | worker-3     | worker-3-t2     | task=223  | result_id=701 words=9 chars=45 sha256=268fc16afd1e
+2026-12-10 03:28:16.146456 | RECORDED  | worker-3     | worker-3-t1     | task=222  | result_id=705 words=8 chars=40 sha256=243ca7def354
+2026-12-10 03:28:16.157824 | CLAIMED   | worker-3     | worker-3-t2     | task=227  | Lote 227: dato dato dato dato 
+2026-12-10 03:28:16.207393 | RECORDED  | worker-3     | worker-3-t3     | task=226  | result_id=707 words=5 chars=25 sha256=b04183ffd5d7
+2026-12-10 03:28:16.214538 | CLAIMED   | worker-3     | worker-3-t1     | task=228  | Lote 228: dato dato dato dato dato 
+2026-12-10 03:28:16.283018 | CLAIMED   | worker-3     | worker-3-t3     | task=229  | Lote 229: dato dato dato dato dato dato 
+2026-12-10 03:28:16.296802 | RECORDED  | worker-3     | worker-3-t2     | task=227  | result_id=712 words=6 chars=30 sha256=1cadd217f6ab
+2026-12-10 03:28:16.359963 | RECORDED  | worker-3     | worker-3-t1     | task=228  | result_id=716 words=7 chars=35 sha256=c3b4bbbcd5f9
+2026-12-10 03:28:16.375565 | CLAIMED   | worker-3     | worker-3-t2     | task=230  | Lote 230: dato dato dato dato dato dato dato 
+2026-12-10 03:28:16.420277 | RECORDED  | worker-3     | worker-3-t3     | task=229  | result_id=719 words=8 chars=40 sha256=8f98733a49bb
+2026-12-10 03:28:16.433110 | CLAIMED   | worker-3     | worker-3-t1     | task=232  | Lote 232: dato dato 
+2026-12-10 03:28:16.490334 | CLAIMED   | worker-3     | worker-3-t3     | task=233  | Lote 233: dato dato dato 
+2026-12-10 03:28:16.513946 | RECORDED  | worker-3     | worker-3-t2     | task=230  | result_id=725 words=9 chars=45 sha256=06eb32d582ae
+2026-12-10 03:28:16.588284 | CLAIMED   | worker-3     | worker-3-t2     | task=234  | Lote 234: dato dato dato dato 
+2026-12-10 03:28:16.731667 | RECORDED  | worker-3     | worker-3-t3     | task=233  | result_id=735 words=5 chars=25 sha256=dbad6b63f2ad
+2026-12-10 03:28:16.754346 | RECORDED  | worker-3     | worker-3-t1     | task=232  | result_id=736 words=4 chars=20 sha256=a715532b68c9
+2026-12-10 03:28:16.802278 | RECORDED  | worker-3     | worker-3-t2     | task=234  | result_id=739 words=6 chars=30 sha256=293b6a862997
+2026-12-10 03:28:16.809099 | CLAIMED   | worker-3     | worker-3-t3     | task=237  | Lote 237: dato dato dato dato dato dato dato 
+2026-12-10 03:28:16.831045 | CLAIMED   | worker-3     | worker-3-t1     | task=237  | Lote 237: dato dato dato dato dato dato dato 
+2026-12-10 03:28:16.890619 | CLAIMED   | worker-3     | worker-3-t2     | task=238  | Lote 238: dato 
+2026-12-10 03:28:16.997518 | RECORDED  | worker-3     | worker-3-t1     | task=237  | result_id=749 words=9 chars=45 sha256=f424dfc505aa
+2026-12-10 03:28:17.008001 | RECORDED  | worker-3     | worker-3-t3     | task=237  | result_id=750 words=9 chars=45 sha256=f424dfc505aa
+2026-12-10 03:28:17.037142 | RECORDED  | worker-3     | worker-3-t2     | task=238  | result_id=752 words=3 chars=15 sha256=957545d89382
+2026-12-10 03:28:17.089176 | CLAIMED   | worker-3     | worker-3-t1     | task=241  | Lote 241: dato dato dato dato 
+2026-12-10 03:28:17.107953 | CLAIMED   | worker-3     | worker-3-t3     | task=242  | Lote 242: dato dato dato dato dato 
+2026-12-10 03:28:17.125495 | CLAIMED   | worker-3     | worker-3-t2     | task=242  | Lote 242: dato dato dato dato dato 
+2026-12-10 03:28:17.297565 | RECORDED  | worker-3     | worker-3-t2     | task=242  | result_id=761 words=7 chars=35 sha256=ed8a46dff6e3
+2026-12-10 03:28:17.396450 | CLAIMED   | worker-3     | worker-3-t2     | task=246  | Lote 246: dato dato 
+2026-12-10 03:28:17.398776 | RECORDED  | worker-3     | worker-3-t1     | task=241  | result_id=766 words=6 chars=30 sha256=efec98c036a4
+2026-12-10 03:28:17.420782 | RECORDED  | worker-3     | worker-3-t3     | task=242  | result_id=769 words=7 chars=35 sha256=ed8a46dff6e3
+2026-12-10 03:28:17.491596 | CLAIMED   | worker-3     | worker-3-t1     | task=247  | Lote 247: dato dato dato 
+2026-12-10 03:28:17.499711 | CLAIMED   | worker-3     | worker-3-t3     | task=247  | Lote 247: dato dato dato 
+2026-12-10 03:28:17.561499 | RECORDED  | worker-3     | worker-3-t2     | task=246  | result_id=772 words=4 chars=20 sha256=fd77a0d68177
+2026-12-10 03:28:17.641154 | CLAIMED   | worker-3     | worker-3-t2     | task=249  | Lote 249: dato dato dato dato dato 
+2026-12-10 03:28:17.695483 | RECORDED  | worker-3     | worker-3-t3     | task=247  | result_id=779 words=5 chars=25 sha256=b8dd87f80344
+2026-12-10 03:28:17.720106 | RECORDED  | worker-3     | worker-3-t1     | task=247  | result_id=781 words=5 chars=25 sha256=b8dd87f80344
+2026-12-10 03:28:17.788152 | CLAIMED   | worker-3     | worker-3-t3     | task=251  | Lote 251: dato dato dato dato dato dato dato 
+2026-12-10 03:28:17.796712 | CLAIMED   | worker-3     | worker-3-t1     | task=251  | Lote 251: dato dato dato dato dato dato dato 
+2026-12-10 03:28:17.886322 | RECORDED  | worker-3     | worker-3-t2     | task=249  | result_id=789 words=7 chars=35 sha256=5d1d668c92b5
+2026-12-10 03:28:17.948206 | CLAIMED   | worker-3     | worker-3-t2     | task=253  | Lote 253: dato dato 
+2026-12-10 03:28:18.053249 | RECORDED  | worker-3     | worker-3-t1     | task=251  | result_id=798 words=9 chars=45 sha256=48e70794c634
+2026-12-10 03:28:18.077489 | RECORDED  | worker-3     | worker-3-t3     | task=251  | result_id=799 words=9 chars=45 sha256=48e70794c634
+2026-12-10 03:28:18.113926 | RECORDED  | worker-3     | worker-3-t2     | task=253  | result_id=801 words=4 chars=20 sha256=106fe480cdac
+2026-12-10 03:28:18.125249 | CLAIMED   | worker-3     | worker-3-t1     | task=255  | Lote 255: dato dato dato dato 
+2026-12-10 03:28:18.154219 | CLAIMED   | worker-3     | worker-3-t3     | task=256  | Lote 256: dato dato dato dato dato 
+2026-12-10 03:28:18.192925 | CLAIMED   | worker-3     | worker-3-t2     | task=256  | Lote 256: dato dato dato dato dato 
+2026-12-10 03:28:18.335019 | RECORDED  | worker-3     | worker-3-t1     | task=255  | result_id=811 words=6 chars=30 sha256=69065a1cd774
+2026-12-10 03:28:18.412704 | CLAIMED   | worker-3     | worker-3-t1     | task=260  | Lote 260: dato dato 
+2026-12-10 03:28:18.453779 | RECORDED  | worker-3     | worker-3-t3     | task=256  | result_id=816 words=7 chars=35 sha256=41b2d87aee6d
+2026-12-10 03:28:18.456233 | RECORDED  | worker-3     | worker-3-t2     | task=256  | result_id=817 words=7 chars=35 sha256=41b2d87aee6d
+2026-12-10 03:28:18.519906 | CLAIMED   | worker-3     | worker-3-t3     | task=262  | Lote 262: dato dato dato dato 
+2026-12-10 03:28:18.525044 | CLAIMED   | worker-3     | worker-3-t2     | task=262  | Lote 262: dato dato dato dato 
+2026-12-10 03:28:18.718007 | RECORDED  | worker-3     | worker-3-t1     | task=260  | result_id=829 words=4 chars=20 sha256=8b018e7878d6
+2026-12-10 03:28:18.735032 | RECORDED  | worker-3     | worker-3-t3     | task=262  | result_id=830 words=6 chars=30 sha256=562efc041a9b
+2026-12-10 03:28:18.774433 | CLAIMED   | worker-3     | worker-3-t1     | task=266  | Lote 266: dato 
+2026-12-10 03:28:18.795589 | CLAIMED   | worker-3     | worker-3-t3     | task=266  | Lote 266: dato 
+2026-12-10 03:28:18.829238 | RECORDED  | worker-3     | worker-3-t2     | task=262  | result_id=838 words=6 chars=30 sha256=562efc041a9b
+2026-12-10 03:28:18.899383 | CLAIMED   | worker-3     | worker-3-t2     | task=268  | Lote 268: dato dato dato 
+2026-12-10 03:28:18.932785 | RECORDED  | worker-3     | worker-3-t3     | task=266  | result_id=842 words=3 chars=15 sha256=8789fc4f14fb
+2026-12-10 03:28:18.996909 | CLAIMED   | worker-3     | worker-3-t3     | task=269  | Lote 269: dato dato dato dato 
+2026-12-10 03:28:19.047771 | RECORDED  | worker-3     | worker-3-t2     | task=268  | result_id=847 words=5 chars=25 sha256=996e2d7871a8
+2026-12-10 03:28:19.076000 | RECORDED  | worker-3     | worker-3-t1     | task=266  | result_id=851 words=3 chars=15 sha256=8789fc4f14fb
+2026-12-10 03:28:19.108802 | CLAIMED   | worker-3     | worker-3-t2     | task=270  | Lote 270: dato dato dato dato dato 
+2026-12-10 03:28:19.146091 | CLAIMED   | worker-3     | worker-3-t1     | task=270  | Lote 270: dato dato dato dato dato 
+2026-12-10 03:28:19.224456 | RECORDED  | worker-3     | worker-3-t3     | task=269  | result_id=857 words=6 chars=30 sha256=732f595100c1
+2026-12-10 03:28:19.293568 | RECORDED  | worker-3     | worker-3-t2     | task=270  | result_id=862 words=7 chars=35 sha256=5b3c1d1bd5f9
+2026-12-10 03:28:19.309120 | CLAIMED   | worker-3     | worker-3-t3     | task=273  | Lote 273: dato 
+2026-12-10 03:28:19.356734 | CLAIMED   | worker-3     | worker-3-t2     | task=274  | Lote 274: dato dato 
+2026-12-10 03:28:19.460466 | RECORDED  | worker-3     | worker-3-t1     | task=270  | result_id=868 words=7 chars=35 sha256=5b3c1d1bd5f9
+2026-12-10 03:28:19.488526 | RECORDED  | worker-3     | worker-3-t2     | task=274  | result_id=869 words=4 chars=20 sha256=de9692e36784
+2026-12-10 03:28:19.530485 | CLAIMED   | worker-3     | worker-3-t1     | task=277  | Lote 277: dato dato dato dato dato 
+2026-12-10 03:28:19.555437 | CLAIMED   | worker-3     | worker-3-t2     | task=278  | Lote 278: dato dato dato dato dato dato 
+2026-12-10 03:28:19.602432 | RECORDED  | worker-3     | worker-3-t3     | task=273  | result_id=878 words=3 chars=15 sha256=f1914def0861
+2026-12-10 03:28:19.677359 | CLAIMED   | worker-3     | worker-3-t3     | task=280  | Lote 280: dato 
+2026-12-10 03:28:19.814705 | RECORDED  | worker-3     | worker-3-t1     | task=277  | result_id=885 words=7 chars=35 sha256=3b5e6e1ee8f7
+2026-12-10 03:28:19.884624 | RECORDED  | worker-3     | worker-3-t2     | task=278  | result_id=889 words=8 chars=40 sha256=bd70f9ab385b
+2026-12-10 03:28:19.886306 | CLAIMED   | worker-3     | worker-3-t1     | task=283  | Lote 283: dato dato dato dato 
+2026-12-10 03:28:19.925361 | RECORDED  | worker-3     | worker-3-t3     | task=280  | result_id=891 words=3 chars=15 sha256=c457f9ec3c93
+2026-12-10 03:28:19.963099 | CLAIMED   | worker-3     | worker-3-t2     | task=284  | Lote 284: dato dato dato dato dato 
+2026-12-10 03:28:19.992421 | CLAIMED   | worker-3     | worker-3-t3     | task=285  | Lote 285: dato dato dato dato dato dato 
+2026-12-10 03:28:20.035742 | RECORDED  | worker-3     | worker-3-t1     | task=283  | result_id=897 words=6 chars=30 sha256=e1abc236038c
+2026-12-10 03:28:20.095238 | RECORDED  | worker-3     | worker-3-t2     | task=284  | result_id=898 words=7 chars=35 sha256=d693ae1ba911
+2026-12-10 03:28:20.100963 | CLAIMED   | worker-3     | worker-3-t1     | task=287  | Lote 287: dato 
+2026-12-10 03:28:20.117620 | RECORDED  | worker-3     | worker-3-t3     | task=285  | result_id=900 words=8 chars=40 sha256=b41d74d32151
+2026-12-10 03:28:20.165509 | CLAIMED   | worker-3     | worker-3-t2     | task=288  | Lote 288: dato dato 
+2026-12-10 03:28:20.190810 | CLAIMED   | worker-3     | worker-3-t3     | task=288  | Lote 288: dato dato 
+2026-12-10 03:28:20.286200 | RECORDED  | worker-3     | worker-3-t1     | task=287  | result_id=910 words=3 chars=15 sha256=82d346adf51d
+2026-12-10 03:28:20.357750 | CLAIMED   | worker-3     | worker-3-t1     | task=290  | Lote 290: dato dato dato dato 
+2026-12-10 03:28:20.386824 | RECORDED  | worker-3     | worker-3-t3     | task=288  | result_id=914 words=4 chars=20 sha256=762ad923c561
+2026-12-10 03:28:20.451127 | CLAIMED   | worker-3     | worker-3-t3     | task=292  | Lote 292: dato dato dato dato dato dato 
+2026-12-10 03:28:20.491007 | RECORDED  | worker-3     | worker-3-t2     | task=288  | result_id=918 words=4 chars=20 sha256=762ad923c561
+2026-12-10 03:28:20.558993 | CLAIMED   | worker-3     | worker-3-t2     | task=294  | Lote 294: dato 
+2026-12-10 03:28:20.664194 | RECORDED  | worker-3     | worker-3-t1     | task=290  | result_id=928 words=6 chars=30 sha256=1246df70a4f8
+2026-12-10 03:28:20.722311 | RECORDED  | worker-3     | worker-3-t3     | task=292  | result_id=930 words=8 chars=40 sha256=3c96b6001bff
+2026-12-10 03:28:20.729027 | RECORDED  | worker-3     | worker-3-t2     | task=294  | result_id=931 words=3 chars=15 sha256=991ab45159a9
+2026-12-10 03:28:20.741617 | CLAIMED   | worker-3     | worker-3-t1     | task=297  | Lote 297: dato dato dato dato 
+2026-12-10 03:28:20.796727 | CLAIMED   | worker-3     | worker-3-t3     | task=298  | Lote 298: dato dato dato dato dato 
+2026-12-10 03:28:20.806367 | CLAIMED   | worker-3     | worker-3-t2     | task=298  | Lote 298: dato dato dato dato dato 
+2026-12-10 03:28:20.975839 | RECORDED  | worker-3     | worker-3-t1     | task=297  | result_id=944 words=6 chars=30 sha256=8c1b6d99d6a2
+2026-12-10 03:28:20.998527 | RECORDED  | worker-3     | worker-3-t3     | task=298  | result_id=945 words=7 chars=35 sha256=65fe972798b5
+2026-12-10 03:28:21.032481 | RECORDED  | worker-3     | worker-3-t2     | task=298  | result_id=947 words=7 chars=35 sha256=65fe972798b5
+2026-12-10 03:28:21.061785 | CLAIMED   | worker-3     | worker-3-t1     | task=302  | Lote 302: dato dato 
+2026-12-10 03:28:21.079522 | CLAIMED   | worker-3     | worker-3-t3     | task=303  | Lote 303: dato dato dato 
+2026-12-10 03:28:21.110950 | CLAIMED   | worker-3     | worker-3-t2     | task=303  | Lote 303: dato dato dato 
+2026-12-10 03:28:21.231218 | RECORDED  | worker-3     | worker-3-t1     | task=302  | result_id=957 words=4 chars=20 sha256=2595dd757b92
+2026-12-10 03:28:21.293424 | RECORDED  | worker-3     | worker-3-t2     | task=303  | result_id=959 words=5 chars=25 sha256=04911b85035c
+2026-12-10 03:28:21.299907 | CLAIMED   | worker-3     | worker-3-t1     | task=306  | Lote 306: dato dato dato dato dato dato 
+2026-12-10 03:28:21.359736 | CLAIMED   | worker-3     | worker-3-t2     | task=307  | Lote 307: dato dato dato dato dato dato dato 
+2026-12-10 03:28:21.387509 | RECORDED  | worker-3     | worker-3-t3     | task=303  | result_id=964 words=5 chars=25 sha256=04911b85035c
+2026-12-10 03:28:21.465745 | CLAIMED   | worker-3     | worker-3-t3     | task=308  | Lote 308: dato 
+2026-12-10 03:28:21.583205 | RECORDED  | worker-3     | worker-3-t1     | task=306  | result_id=974 words=8 chars=40 sha256=f478e831b794
+2026-12-10 03:28:21.647763 | CLAIMED   | worker-3     | worker-3-t1     | task=312  | Lote 312: dato dato dato dato dato 
+2026-12-10 03:28:21.674629 | RECORDED  | worker-3     | worker-3-t2     | task=307  | result_id=978 words=9 chars=45 sha256=9529d177e0f9
+2026-12-10 03:28:21.735203 | CLAIMED   | worker-3     | worker-3-t2     | task=313  | Lote 313: dato dato dato dato dato dato 
+2026-12-10 03:28:21.767359 | RECORDED  | worker-3     | worker-3-t3     | task=308  | result_id=983 words=3 chars=15 sha256=bf969f3d1fe7
+2026-12-10 03:28:21.842090 | CLAIMED   | worker-3     | worker-3-t3     | task=315  | Lote 315: dato 
+2026-12-10 03:28:21.867303 | RECORDED  | worker-3     | worker-3-t2     | task=313  | result_id=988 words=8 chars=40 sha256=f772dab63edf
+2026-12-10 03:28:21.928767 | RECORDED  | worker-3     | worker-3-t1     | task=312  | result_id=993 words=7 chars=35 sha256=fc92cc075d48
+2026-12-10 03:28:21.937030 | CLAIMED   | worker-3     | worker-3-t2     | task=316  | Lote 316: dato dato 
+2026-12-10 03:28:21.999923 | CLAIMED   | worker-3     | worker-3-t1     | task=317  | Lote 317: dato dato dato 
+2026-12-10 03:28:22.015229 | RECORDED  | worker-3     | worker-3-t3     | task=315  | result_id=997 words=3 chars=15 sha256=7ba2138a8058
+2026-12-10 03:28:22.093124 | CLAIMED   | worker-3     | worker-3-t3     | task=318  | Lote 318: dato dato dato dato 
+2026-12-10 03:28:22.152528 | RECORDED  | worker-3     | worker-3-t2     | task=316  | result_id=1003 words=4 chars=20 sha256=2dbbcff8582f
+2026-12-10 03:28:22.248903 | RECORDED  | worker-3     | worker-3-t1     | task=317  | result_id=1008 words=5 chars=25 sha256=5ee6b74a1587
+2026-12-10 03:28:22.257856 | CLAIMED   | worker-3     | worker-3-t2     | task=320  | Lote 320: dato dato dato dato dato dato 
+2026-12-10 03:28:22.338054 | RECORDED  | worker-3     | worker-3-t3     | task=318  | result_id=1012 words=6 chars=30 sha256=2157f5a17558
+2026-12-10 03:28:22.385259 | CLAIMED   | worker-3     | worker-3-t1     | task=322  | Lote 322: dato 
+2026-12-10 03:28:22.443603 | CLAIMED   | worker-3     | worker-3-t3     | task=323  | Lote 323: dato dato 
+2026-12-10 03:28:22.469131 | RECORDED  | worker-3     | worker-3-t2     | task=320  | result_id=1016 words=8 chars=40 sha256=88bd68c8d3c5
+2026-12-10 03:28:22.540675 | CLAIMED   | worker-3     | worker-3-t2     | task=325  | Lote 325: dato dato dato dato 
+2026-12-10 03:28:22.572140 | RECORDED  | worker-3     | worker-3-t1     | task=322  | result_id=1020 words=3 chars=15 sha256=f24e5b6e51c2
+2026-12-10 03:28:22.594170 | RECORDED  | worker-3     | worker-3-t3     | task=323  | result_id=1022 words=4 chars=20 sha256=174ad58f0dde
+2026-12-10 03:28:22.648928 | CLAIMED   | worker-3     | worker-3-t1     | task=326  | Lote 326: dato dato dato dato dato 
+2026-12-10 03:28:22.672708 | CLAIMED   | worker-3     | worker-3-t3     | task=326  | Lote 326: dato dato dato dato dato 
+2026-12-10 03:28:22.731888 | RECORDED  | worker-3     | worker-3-t2     | task=325  | result_id=1031 words=6 chars=30 sha256=f2b9ca88f1c1
+2026-12-10 03:28:22.798595 | CLAIMED   | worker-3     | worker-3-t2     | task=329  | Lote 329: dato 
+2026-12-10 03:28:22.915755 | RECORDED  | worker-3     | worker-3-t3     | task=326  | result_id=1038 words=7 chars=35 sha256=151a24f53417
+2026-12-10 03:28:22.943956 | RECORDED  | worker-3     | worker-3-t1     | task=326  | result_id=1039 words=7 chars=35 sha256=151a24f53417
+2026-12-10 03:28:22.994346 | CLAIMED   | worker-3     | worker-3-t3     | task=331  | Lote 331: dato dato dato 
+2026-12-10 03:28:23.023235 | CLAIMED   | worker-3     | worker-3-t1     | task=332  | Lote 332: dato dato dato dato 
+2026-12-10 03:28:23.071515 | RECORDED  | worker-3     | worker-3-t2     | task=329  | result_id=1048 words=3 chars=15 sha256=c8b4603c5317
+2026-12-10 03:28:23.133520 | CLAIMED   | worker-3     | worker-3-t2     | task=334  | Lote 334: dato dato dato dato dato dato 
+2026-12-10 03:28:23.253780 | RECORDED  | worker-3     | worker-3-t1     | task=332  | result_id=1055 words=6 chars=30 sha256=a444dfd3dabe
+2026-12-10 03:28:23.287193 | RECORDED  | worker-3     | worker-3-t3     | task=331  | result_id=1057 words=5 chars=25 sha256=880a2409e396
+2026-12-10 03:28:23.303839 | RECORDED  | worker-3     | worker-3-t2     | task=334  | result_id=1059 words=8 chars=40 sha256=583d9fefe5bb
+2026-12-10 03:28:23.333523 | CLAIMED   | worker-3     | worker-3-t1     | task=337  | Lote 337: dato dato 
+2026-12-10 03:28:23.353526 | CLAIMED   | worker-3     | worker-3-t3     | task=337  | Lote 337: dato dato 
+2026-12-10 03:28:23.372609 | CLAIMED   | worker-3     | worker-3-t2     | task=338  | Lote 338: dato dato dato 
+2026-12-10 03:28:23.512994 | RECORDED  | worker-3     | worker-3-t3     | task=337  | result_id=1068 words=4 chars=20 sha256=a5e0ffaff9a4
+2026-12-10 03:28:23.582407 | CLAIMED   | worker-3     | worker-3-t3     | task=340  | Lote 340: dato dato dato dato dato 
+2026-12-10 03:28:23.613236 | RECORDED  | worker-3     | worker-3-t1     | task=337  | result_id=1074 words=4 chars=20 sha256=a5e0ffaff9a4
+2026-12-10 03:28:23.621055 | RECORDED  | worker-3     | worker-3-t2     | task=338  | result_id=1075 words=5 chars=25 sha256=637e03561d07
+2026-12-10 03:28:23.694736 | CLAIMED   | worker-3     | worker-3-t1     | task=342  | Lote 342: dato dato dato dato dato dato dato 
+2026-12-10 03:28:23.706543 | CLAIMED   | worker-3     | worker-3-t2     | task=342  | Lote 342: dato dato dato dato dato dato dato 
+2026-12-10 03:28:23.880204 | RECORDED  | worker-3     | worker-3-t3     | task=340  | result_id=1085 words=7 chars=35 sha256=0d2af1b15cea
+2026-12-10 03:28:23.950306 | CLAIMED   | worker-3     | worker-3-t3     | task=345  | Lote 345: dato dato dato 
+2026-12-10 03:28:23.965333 | RECORDED  | worker-3     | worker-3-t1     | task=342  | result_id=1089 words=9 chars=45 sha256=c27d3fa019d0
+2026-12-10 03:28:23.975483 | RECORDED  | worker-3     | worker-3-t2     | task=342  | result_id=1091 words=9 chars=45 sha256=c27d3fa019d0
+2026-12-10 03:28:24.067891 | CLAIMED   | worker-3     | worker-3-t1     | task=347  | Lote 347: dato dato dato dato dato 
+2026-12-10 03:28:24.096516 | CLAIMED   | worker-3     | worker-3-t2     | task=347  | Lote 347: dato dato dato dato dato 
+2026-12-10 03:28:24.102257 | RECORDED  | worker-3     | worker-3-t3     | task=345  | result_id=1096 words=5 chars=25 sha256=0f738cf41f77
+2026-12-10 03:28:24.182134 | CLAIMED   | worker-3     | worker-3-t3     | task=349  | Lote 349: dato dato dato dato dato dato dato 
+2026-12-10 03:28:24.287625 | RECORDED  | worker-3     | worker-3-t2     | task=347  | result_id=1103 words=7 chars=35 sha256=3409f53dc802
+2026-12-10 03:28:24.301162 | RECORDED  | worker-3     | worker-3-t1     | task=347  | result_id=1104 words=7 chars=35 sha256=3409f53dc802
+2026-12-10 03:28:24.358784 | CLAIMED   | worker-3     | worker-3-t2     | task=351  | Lote 351: dato dato 
+2026-12-10 03:28:24.370306 | CLAIMED   | worker-3     | worker-3-t1     | task=352  | Lote 352: dato dato dato 
+2026-12-10 03:28:24.453873 | RECORDED  | worker-3     | worker-3-t3     | task=349  | result_id=1113 words=9 chars=45 sha256=a1043607f013
+2026-12-10 03:28:24.517322 | CLAIMED   | worker-3     | worker-3-t3     | task=354  | Lote 354: dato dato dato dato dato 
+2026-12-10 03:28:24.529385 | RECORDED  | worker-3     | worker-3-t2     | task=351  | result_id=1116 words=4 chars=20 sha256=663582cfe6dc
+2026-12-10 03:28:24.594066 | CLAIMED   | worker-3     | worker-3-t2     | task=355  | Lote 355: dato dato dato dato dato dato 
+2026-12-10 03:28:24.675349 | RECORDED  | worker-3     | worker-3-t1     | task=352  | result_id=1122 words=5 chars=25 sha256=474f703ae967
+2026-12-10 03:28:24.685747 | RECORDED  | worker-3     | worker-3-t3     | task=354  | result_id=1123 words=7 chars=35 sha256=c31e13119aee
+2026-12-10 03:28:24.752663 | CLAIMED   | worker-3     | worker-3-t1     | task=357  | Lote 357: dato 
+2026-12-10 03:28:24.757762 | CLAIMED   | worker-3     | worker-3-t3     | task=357  | Lote 357: dato 
+2026-12-10 03:28:24.898598 | RECORDED  | worker-3     | worker-3-t2     | task=355  | result_id=1133 words=8 chars=40 sha256=e839216ac650
+2026-12-10 03:28:24.924934 | RECORDED  | worker-3     | worker-3-t1     | task=357  | result_id=1134 words=3 chars=15 sha256=1c00f590dd4e
+2026-12-10 03:28:24.969344 | CLAIMED   | worker-3     | worker-3-t2     | task=361  | Lote 361: dato dato dato dato dato 
+2026-12-10 03:28:24.988485 | CLAIMED   | worker-3     | worker-3-t1     | task=361  | Lote 361: dato dato dato dato dato 
+2026-12-10 03:28:24.992259 | RECORDED  | worker-3     | worker-3-t3     | task=357  | result_id=1137 words=3 chars=15 sha256=1c00f590dd4e
+2026-12-10 03:28:25.057792 | CLAIMED   | worker-3     | worker-3-t3     | task=363  | Lote 363: dato dato dato dato dato dato dato 
+2026-12-10 03:28:25.207719 | RECORDED  | worker-3     | worker-3-t2     | task=361  | result_id=1148 words=7 chars=35 sha256=5decccae1a31
+2026-12-10 03:28:25.276490 | CLAIMED   | worker-3     | worker-3-t2     | task=367  | Lote 367: dato dato dato dato 
+2026-12-10 03:28:25.287217 | RECORDED  | worker-3     | worker-3-t1     | task=361  | result_id=1152 words=7 chars=35 sha256=5decccae1a31
+2026-12-10 03:28:25.358708 | CLAIMED   | worker-3     | worker-3-t1     | task=368  | Lote 368: dato dato dato dato dato 
+2026-12-10 03:28:25.386835 | RECORDED  | worker-3     | worker-3-t3     | task=363  | result_id=1158 words=9 chars=45 sha256=40ab8cca2b93
+2026-12-10 03:28:25.458518 | CLAIMED   | worker-3     | worker-3-t3     | task=369  | Lote 369: dato dato dato dato dato dato 
+2026-12-10 03:28:25.565756 | RECORDED  | worker-3     | worker-3-t2     | task=367  | result_id=1164 words=6 chars=30 sha256=10d4f2ddc4b1
+2026-12-10 03:28:25.602129 | RECORDED  | worker-3     | worker-3-t3     | task=369  | result_id=1166 words=8 chars=40 sha256=2b996fa79c2b
+2026-12-10 03:28:25.636124 | CLAIMED   | worker-3     | worker-3-t2     | task=372  | Lote 372: dato dato 
+2026-12-10 03:28:25.646794 | RECORDED  | worker-3     | worker-3-t1     | task=368  | result_id=1169 words=7 chars=35 sha256=581ad91c9bde
+2026-12-10 03:28:25.674454 | CLAIMED   | worker-3     | worker-3-t3     | task=372  | Lote 372: dato dato 
+2026-12-10 03:28:25.712082 | CLAIMED   | worker-3     | worker-3-t1     | task=373  | Lote 373: dato dato dato 
+2026-12-10 03:28:25.848914 | RECORDED  | worker-3     | worker-3-t2     | task=372  | result_id=1180 words=4 chars=20 sha256=f8b348008b20
+2026-12-10 03:28:25.904989 | RECORDED  | worker-3     | worker-3-t1     | task=373  | result_id=1181 words=5 chars=25 sha256=9d9950d62a1a
+2026-12-10 03:28:25.910552 | CLAIMED   | worker-3     | worker-3-t2     | task=377  | Lote 377: dato dato dato dato dato dato dato 
+2026-12-10 03:28:25.939498 | RECORDED  | worker-3     | worker-3-t3     | task=372  | result_id=1183 words=4 chars=20 sha256=f8b348008b20
+2026-12-10 03:28:25.964952 | CLAIMED   | worker-3     | worker-3-t1     | task=378  | Lote 378: dato 
+2026-12-10 03:28:25.999186 | CLAIMED   | worker-3     | worker-3-t3     | task=378  | Lote 378: dato 
+2026-12-10 03:28:26.102677 | RECORDED  | worker-3     | worker-3-t2     | task=377  | result_id=1194 words=9 chars=45 sha256=b9a10e9991e3
+2026-12-10 03:28:26.108180 | RECORDED  | worker-3     | worker-3-t1     | task=378  | result_id=1195 words=3 chars=15 sha256=d50281740142
+2026-12-10 03:28:26.156384 | RECORDED  | worker-3     | worker-3-t3     | task=378  | result_id=1198 words=3 chars=15 sha256=d50281740142
+2026-12-10 03:28:26.180998 | CLAIMED   | worker-3     | worker-3-t2     | task=381  | Lote 381: dato dato dato dato 
+2026-12-10 03:28:26.194157 | CLAIMED   | worker-3     | worker-3-t1     | task=382  | Lote 382: dato dato dato dato dato 
+2026-12-10 03:28:26.224510 | CLAIMED   | worker-3     | worker-3-t3     | task=382  | Lote 382: dato dato dato dato dato 
+2026-12-10 03:28:26.397981 | RECORDED  | worker-3     | worker-3-t2     | task=381  | result_id=1207 words=6 chars=30 sha256=a4f2e5963d36
+2026-12-10 03:28:26.460736 | CLAIMED   | worker-3     | worker-3-t2     | task=386  | Lote 386: dato dato 
+2026-12-10 03:28:26.515560 | RECORDED  | worker-3     | worker-3-t1     | task=382  | result_id=1213 words=7 chars=35 sha256=b5742c7f8e21
+2026-12-10 03:28:26.523575 | RECORDED  | worker-3     | worker-3-t3     | task=382  | result_id=1214 words=7 chars=35 sha256=b5742c7f8e21
+2026-12-10 03:28:26.583628 | CLAIMED   | worker-3     | worker-3-t1     | task=388  | Lote 388: dato dato dato dato 
+2026-12-10 03:28:26.590328 | CLAIMED   | worker-3     | worker-3-t3     | task=389  | Lote 389: dato dato dato dato dato 
+2026-12-10 03:28:26.632179 | RECORDED  | worker-3     | worker-3-t2     | task=386  | result_id=1219 words=4 chars=20 sha256=0b378c1c8121
+2026-12-10 03:28:26.715394 | CLAIMED   | worker-3     | worker-3-t2     | task=391  | Lote 391: dato dato dato dato dato dato dato 
+2026-12-10 03:28:26.823473 | RECORDED  | worker-3     | worker-3-t1     | task=388  | result_id=1229 words=6 chars=30 sha256=7b73ac909f21
+2026-12-10 03:28:26.837377 | RECORDED  | worker-3     | worker-3-t3     | task=389  | result_id=1230 words=7 chars=35 sha256=d6d08f8fb4e4
+2026-12-10 03:28:26.880098 | RECORDED  | worker-3     | worker-3-t2     | task=391  | result_id=1232 words=9 chars=45 sha256=9bd3a66040e3
+2026-12-10 03:28:26.886674 | CLAIMED   | worker-3     | worker-3-t1     | task=393  | Lote 393: dato dato 
+2026-12-10 03:28:26.902200 | CLAIMED   | worker-3     | worker-3-t3     | task=393  | Lote 393: dato dato 
+2026-12-10 03:28:26.944673 | CLAIMED   | worker-3     | worker-3-t2     | task=394  | Lote 394: dato dato dato 
+2026-12-10 03:28:27.080141 | RECORDED  | worker-3     | worker-3-t3     | task=393  | result_id=1242 words=4 chars=20 sha256=84acc7e3621a
+2026-12-10 03:28:27.103334 | RECORDED  | worker-3     | worker-3-t1     | task=393  | result_id=1244 words=4 chars=20 sha256=84acc7e3621a
+2026-12-10 03:28:27.137595 | RECORDED  | worker-3     | worker-3-t2     | task=394  | result_id=1247 words=5 chars=25 sha256=04d388da15ed
+2026-12-10 03:28:27.150336 | CLAIMED   | worker-3     | worker-3-t3     | task=398  | Lote 398: dato dato dato dato dato dato dato 
+2026-12-10 03:28:27.172977 | CLAIMED   | worker-3     | worker-3-t1     | task=398  | Lote 398: dato dato dato dato dato dato dato 
+2026-12-10 03:28:27.212605 | CLAIMED   | worker-3     | worker-3-t2     | task=399  | Lote 399: dato 
+2026-12-10 03:28:27.320067 | RECORDED  | worker-3     | worker-3-t1     | task=398  | result_id=1255 words=9 chars=45 sha256=f602dbe1ee48
+2026-12-10 03:28:27.390150 | RECORDED  | worker-3     | worker-3-t3     | task=398  | result_id=1260 words=9 chars=45 sha256=f602dbe1ee48
+2026-12-10 03:28:27.395904 | CLAIMED   | worker-3     | worker-3-t1     | task=401  | Lote 401: dato dato dato 
+2026-12-10 03:28:27.461958 | CLAIMED   | worker-3     | worker-3-t3     | task=403  | Lote 403: dato dato dato dato dato 
+2026-12-10 03:28:27.498620 | RECORDED  | worker-3     | worker-3-t2     | task=399  | result_id=1266 words=3 chars=15 sha256=ad7f43a0df76
+2026-12-10 03:28:27.571071 | CLAIMED   | worker-3     | worker-3-t2     | task=405  | Lote 405: dato dato dato dato dato dato dato 
+2026-12-10 03:28:27.576506 | RECORDED  | worker-3     | worker-3-t1     | task=401  | result_id=1268 words=5 chars=25 sha256=15fd7aedc941
+2026-12-10 03:28:27.648202 | CLAIMED   | worker-3     | worker-3-t1     | task=406  | Lote 406: dato 
+2026-12-10 03:28:27.707096 | RECORDED  | worker-3     | worker-3-t2     | task=405  | result_id=1276 words=9 chars=45 sha256=0bba33e7f018
+2026-12-10 03:28:27.764080 | RECORDED  | worker-3     | worker-3-t3     | task=403  | result_id=1279 words=7 chars=35 sha256=af51840737b2
+2026-12-10 03:28:27.794469 | CLAIMED   | worker-3     | worker-3-t2     | task=408  | Lote 408: dato dato dato 
+2026-12-10 03:28:27.834963 | CLAIMED   | worker-3     | worker-3-t3     | task=409  | Lote 409: dato dato dato dato 
+2026-12-10 03:28:27.956860 | RECORDED  | worker-3     | worker-3-t1     | task=406  | result_id=1285 words=3 chars=15 sha256=ae9006b682d6
+2026-12-10 03:28:28.039240 | CLAIMED   | worker-3     | worker-3-t1     | task=411  | Lote 411: dato dato dato dato dato dato 
+2026-12-10 03:28:28.043026 | RECORDED  | worker-3     | worker-3-t2     | task=408  | result_id=1292 words=5 chars=25 sha256=8a76666703ba
+2026-12-10 03:28:28.114486 | CLAIMED   | worker-3     | worker-3-t2     | task=413  | Lote 413: dato 
+2026-12-10 03:28:28.131420 | RECORDED  | worker-3     | worker-3-t3     | task=409  | result_id=1294 words=6 chars=30 sha256=79d40fce8334
+2026-12-10 03:28:28.199305 | CLAIMED   | worker-3     | worker-3-t3     | task=414  | Lote 414: dato dato 
+2026-12-10 03:28:28.271770 | RECORDED  | worker-3     | worker-3-t1     | task=411  | result_id=1303 words=8 chars=40 sha256=44d78b9d9f67
+2026-12-10 03:28:28.333843 | CLAIMED   | worker-3     | worker-3-t1     | task=416  | Lote 416: dato dato dato dato 
+2026-12-10 03:28:28.393110 | RECORDED  | worker-3     | worker-3-t2     | task=413  | result_id=1309 words=3 chars=15 sha256=c19018b07e68
+2026-12-10 03:28:28.462036 | CLAIMED   | worker-3     | worker-3-t2     | task=418  | Lote 418: dato dato dato dato dato dato 
+2026-12-10 03:28:28.502683 | RECORDED  | worker-3     | worker-3-t3     | task=414  | result_id=1316 words=4 chars=20 sha256=86c14791caf1
+2026-12-10 03:28:28.566802 | CLAIMED   | worker-3     | worker-3-t3     | task=420  | Lote 420: dato 
+2026-12-10 03:28:28.628924 | RECORDED  | worker-3     | worker-3-t1     | task=416  | result_id=1321 words=6 chars=30 sha256=72708860a0ba
+2026-12-10 03:28:28.693916 | CLAIMED   | worker-3     | worker-3-t1     | task=422  | Lote 422: dato dato dato 
+2026-12-10 03:28:28.713862 | RECORDED  | worker-3     | worker-3-t2     | task=418  | result_id=1323 words=8 chars=40 sha256=6bdd7a421f36
+2026-12-10 03:28:28.772221 | RECORDED  | worker-3     | worker-3-t3     | task=420  | result_id=1328 words=3 chars=15 sha256=0f860bfcafc4
+2026-12-10 03:28:28.788259 | CLAIMED   | worker-3     | worker-3-t2     | task=423  | Lote 423: dato dato dato dato 
+2026-12-10 03:28:28.854534 | CLAIMED   | worker-3     | worker-3-t3     | task=424  | Lote 424: dato dato dato dato dato 
+2026-12-10 03:28:28.928432 | RECORDED  | worker-3     | worker-3-t2     | task=423  | result_id=1335 words=6 chars=30 sha256=0b9d06fe1119
+2026-12-10 03:28:29.002839 | RECORDED  | worker-3     | worker-3-t1     | task=422  | result_id=1340 words=5 chars=25 sha256=d2ac13245d24
+2026-12-10 03:28:29.007021 | CLAIMED   | worker-3     | worker-3-t2     | task=427  | Lote 427: dato 
+2026-12-10 03:28:29.020829 | RECORDED  | worker-3     | worker-3-t3     | task=424  | result_id=1341 words=7 chars=35 sha256=af624c84a9bb
+2026-12-10 03:28:29.066165 | CLAIMED   | worker-3     | worker-3-t1     | task=428  | Lote 428: dato dato 
+2026-12-10 03:28:29.087084 | CLAIMED   | worker-3     | worker-3-t3     | task=428  | Lote 428: dato dato 
+2026-12-10 03:28:29.186937 | RECORDED  | worker-3     | worker-3-t2     | task=427  | result_id=1349 words=3 chars=15 sha256=0f2a173ca97f
+2026-12-10 03:28:29.251538 | CLAIMED   | worker-3     | worker-3-t2     | task=431  | Lote 431: dato dato dato dato dato 
+2026-12-10 03:28:29.271174 | RECORDED  | worker-3     | worker-3-t3     | task=428  | result_id=1351 words=4 chars=20 sha256=e63487ee3586
+2026-12-10 03:28:29.330403 | CLAIMED   | worker-3     | worker-3-t3     | task=432  | Lote 432: dato dato dato dato dato dato 
+2026-12-10 03:28:29.377932 | RECORDED  | worker-3     | worker-3-t1     | task=428  | result_id=1358 words=4 chars=20 sha256=e63487ee3586
+2026-12-10 03:28:29.442107 | CLAIMED   | worker-3     | worker-3-t1     | task=434  | Lote 434: dato 
+2026-12-10 03:28:29.520789 | RECORDED  | worker-3     | worker-3-t2     | task=431  | result_id=1364 words=7 chars=35 sha256=17d116f6967f
+2026-12-10 03:28:29.587188 | CLAIMED   | worker-3     | worker-3-t2     | task=436  | Lote 436: dato dato dato 
+2026-12-10 03:28:29.630222 | RECORDED  | worker-3     | worker-3-t1     | task=434  | result_id=1369 words=3 chars=15 sha256=0c1520267a2f
+2026-12-10 03:28:29.632473 | RECORDED  | worker-3     | worker-3-t3     | task=432  | result_id=1370 words=8 chars=40 sha256=0a2ec4354a8d
+2026-12-10 03:28:29.709361 | CLAIMED   | worker-3     | worker-3-t1     | task=438  | Lote 438: dato dato dato dato dato 
+2026-12-10 03:28:29.717926 | CLAIMED   | worker-3     | worker-3-t3     | task=438  | Lote 438: dato dato dato dato dato 
+2026-12-10 03:28:29.855922 | RECORDED  | worker-3     | worker-3-t2     | task=436  | result_id=1379 words=5 chars=25 sha256=c2d5d0abfa9a
+2026-12-10 03:28:29.920987 | CLAIMED   | worker-3     | worker-3-t2     | task=441  | Lote 441: dato 
+2026-12-10 03:28:30.041233 | RECORDED  | worker-3     | worker-3-t1     | task=438  | result_id=1387 words=7 chars=35 sha256=2e24c7b9cf9d
+2026-12-10 03:28:30.053858 | RECORDED  | worker-3     | worker-3-t3     | task=438  | result_id=1389 words=7 chars=35 sha256=2e24c7b9cf9d
+2026-12-10 03:28:30.092505 | RECORDED  | worker-3     | worker-3-t2     | task=441  | result_id=1391 words=3 chars=15 sha256=d854fa1c8e3e
+2026-12-10 03:28:30.113602 | CLAIMED   | worker-3     | worker-3-t1     | task=444  | Lote 444: dato dato dato dato 
+2026-12-10 03:28:30.132725 | CLAIMED   | worker-3     | worker-3-t3     | task=444  | Lote 444: dato dato dato dato 
+2026-12-10 03:28:30.161582 | CLAIMED   | worker-3     | worker-3-t2     | task=445  | Lote 445: dato dato dato dato dato 
+2026-12-10 03:28:30.251434 | RECORDED  | worker-3     | worker-3-t1     | task=444  | result_id=1399 words=6 chars=30 sha256=0ea536c969b5
+2026-12-10 03:28:30.326891 | CLAIMED   | worker-3     | worker-3-t1     | task=448  | Lote 448: dato 
+2026-12-10 03:28:30.355426 | RECORDED  | worker-3     | worker-3-t3     | task=444  | result_id=1403 words=6 chars=30 sha256=0ea536c969b5
+2026-12-10 03:28:30.400136 | RECORDED  | worker-3     | worker-3-t2     | task=445  | result_id=1407 words=7 chars=35 sha256=f94ffdf82273
+2026-12-10 03:28:30.439295 | CLAIMED   | worker-3     | worker-3-t3     | task=449  | Lote 449: dato dato 
+2026-12-10 03:28:30.469665 | CLAIMED   | worker-3     | worker-3-t2     | task=450  | Lote 450: dato dato dato 
+2026-12-10 03:28:30.533473 | RECORDED  | worker-3     | worker-3-t1     | task=448  | result_id=1412 words=3 chars=15 sha256=4a52d03a554c
+2026-12-10 03:28:30.617768 | RECORDED  | worker-3     | worker-3-t2     | task=450  | result_id=1416 words=5 chars=25 sha256=dd01e47d02e2
+2026-12-10 03:28:30.624557 | CLAIMED   | worker-3     | worker-3-t1     | task=452  | Lote 452: dato dato dato dato dato 
+2026-12-10 03:28:30.650857 | RECORDED  | worker-3     | worker-3-t3     | task=449  | result_id=1417 words=4 chars=20 sha256=04f421cca884
+2026-12-10 03:28:30.685162 | CLAIMED   | worker-3     | worker-3-t2     | task=453  | Lote 453: dato dato dato dato dato dato 
+2026-12-10 03:28:30.723560 | CLAIMED   | worker-3     | worker-3-t3     | task=453  | Lote 453: dato dato dato dato dato dato 
+2026-12-10 03:28:30.785673 | RECORDED  | worker-3     | worker-3-t1     | task=452  | result_id=1424 words=7 chars=35 sha256=29cc03c23b69
+2026-12-10 03:28:30.844501 | RECORDED  | worker-3     | worker-3-t2     | task=453  | result_id=1428 words=8 chars=40 sha256=faf9d3798b98
+2026-12-10 03:28:30.853025 | CLAIMED   | worker-3     | worker-3-t1     | task=455  | Lote 455: dato 
+2026-12-10 03:28:30.905713 | CLAIMED   | worker-3     | worker-3-t2     | task=456  | Lote 456: dato dato 
+2026-12-10 03:28:30.984260 | RECORDED  | worker-3     | worker-3-t3     | task=453  | result_id=1434 words=8 chars=40 sha256=faf9d3798b98
+2026-12-10 03:28:31.043746 | CLAIMED   | worker-3     | worker-3-t3     | task=458  | Lote 458: dato dato dato dato 
+2026-12-10 03:28:31.105082 | RECORDED  | worker-3     | worker-3-t1     | task=455  | result_id=1439 words=3 chars=15 sha256=47e12b876d3e
+2026-12-10 03:28:31.114871 | RECORDED  | worker-3     | worker-3-t2     | task=456  | result_id=1441 words=4 chars=20 sha256=802022302e1e
+2026-12-10 03:28:31.171214 | CLAIMED   | worker-3     | worker-3-t1     | task=460  | Lote 460: dato dato dato dato dato dato 
+2026-12-10 03:28:31.196640 | CLAIMED   | worker-3     | worker-3-t2     | task=460  | Lote 460: dato dato dato dato dato dato 
+2026-12-10 03:28:31.293858 | RECORDED  | worker-3     | worker-3-t3     | task=458  | result_id=1450 words=6 chars=30 sha256=98ccc3f7ccd5
+2026-12-10 03:28:31.356308 | CLAIMED   | worker-3     | worker-3-t3     | task=464  | Lote 464: dato dato dato 
+2026-12-10 03:28:31.365228 | RECORDED  | worker-3     | worker-3-t1     | task=460  | result_id=1452 words=8 chars=40 sha256=ccc0d5db8313
+2026-12-10 03:28:31.442471 | CLAIMED   | worker-3     | worker-3-t1     | task=465  | Lote 465: dato dato dato dato 
+2026-12-10 03:28:31.445185 | RECORDED  | worker-3     | worker-3-t2     | task=460  | result_id=1455 words=8 chars=40 sha256=ccc0d5db8313
+2026-12-10 03:28:31.535273 | RECORDED  | worker-3     | worker-3-t3     | task=464  | result_id=1463 words=5 chars=25 sha256=cd0b1bf12dc1
+2026-12-10 03:28:31.582276 | CLAIMED   | worker-3     | worker-3-t2     | task=466  | Lote 466: dato dato dato dato dato 
+2026-12-10 03:28:31.617803 | CLAIMED   | worker-3     | worker-3-t3     | task=467  | Lote 467: dato dato dato dato dato dato 
+2026-12-10 03:28:31.702756 | RECORDED  | worker-3     | worker-3-t2     | task=466  | result_id=1468 words=7 chars=35 sha256=13a623f79049
+2026-12-10 03:28:31.726169 | RECORDED  | worker-3     | worker-3-t1     | task=465  | result_id=1469 words=6 chars=30 sha256=4679b1b311fd
+2026-12-10 03:28:31.766416 | CLAIMED   | worker-3     | worker-3-t2     | task=469  | Lote 469: dato 
+2026-12-10 03:28:31.792066 | CLAIMED   | worker-3     | worker-3-t1     | task=470  | Lote 470: dato dato 
+2026-12-10 03:28:31.838201 | RECORDED  | worker-3     | worker-3-t3     | task=467  | result_id=1474 words=8 chars=40 sha256=15f09562dc8c
+2026-12-10 03:28:31.906235 | CLAIMED   | worker-3     | worker-3-t3     | task=471  | Lote 471: dato dato dato 
+2026-12-10 03:28:31.938683 | RECORDED  | worker-3     | worker-3-t1     | task=470  | result_id=1482 words=4 chars=20 sha256=efd7824c49d1
+2026-12-10 03:28:32.016312 | CLAIMED   | worker-3     | worker-3-t1     | task=473  | Lote 473: dato dato dato dato dato 
+2026-12-10 03:28:32.075956 | RECORDED  | worker-3     | worker-3-t2     | task=469  | result_id=1487 words=3 chars=15 sha256=a3328995ecc4
+2026-12-10 03:28:32.136433 | CLAIMED   | worker-3     | worker-3-t2     | task=475  | Lote 475: dato dato dato dato dato dato dato 
+2026-12-10 03:28:32.184391 | RECORDED  | worker-3     | worker-3-t3     | task=471  | result_id=1491 words=5 chars=25 sha256=e55cb1c909c9
+2026-12-10 03:28:32.261216 | CLAIMED   | worker-3     | worker-3-t3     | task=476  | Lote 476: dato 
+2026-12-10 03:28:32.281420 | RECORDED  | worker-3     | worker-3-t1     | task=473  | result_id=1498 words=7 chars=35 sha256=88096a5425cb
+2026-12-10 03:28:32.342475 | CLAIMED   | worker-3     | worker-3-t1     | task=478  | Lote 478: dato dato dato 
+2026-12-10 03:28:32.371278 | RECORDED  | worker-3     | worker-3-t2     | task=475  | result_id=1501 words=9 chars=45 sha256=0f80e6491835
+2026-12-10 03:28:32.433226 | CLAIMED   | worker-3     | worker-3-t2     | task=479  | Lote 479: dato dato dato dato 
+2026-12-10 03:28:32.554237 | RECORDED  | worker-3     | worker-3-t3     | task=476  | result_id=1509 words=3 chars=15 sha256=0d26d39d9a93
+2026-12-10 03:28:32.586471 | RECORDED  | worker-3     | worker-3-t2     | task=479  | result_id=1511 words=6 chars=30 sha256=a9237c28ec21
+2026-12-10 03:28:32.619636 | CLAIMED   | worker-3     | worker-3-t3     | task=483  | Lote 483: dato 
+2026-12-10 03:28:32.645156 | RECORDED  | worker-3     | worker-3-t1     | task=478  | result_id=1515 words=5 chars=25 sha256=ca87967f6cd3
+2026-12-10 03:28:32.655546 | CLAIMED   | worker-3     | worker-3-t2     | task=483  | Lote 483: dato 
+2026-12-10 03:28:32.716753 | CLAIMED   | worker-3     | worker-3-t1     | task=484  | Lote 484: dato dato 
+2026-12-10 03:28:32.799488 | RECORDED  | worker-3     | worker-3-t2     | task=483  | result_id=1521 words=3 chars=15 sha256=d445af807aa1
+2026-12-10 03:28:32.879964 | CLAIMED   | worker-3     | worker-3-t2     | task=487  | Lote 487: dato dato dato dato dato 
+2026-12-10 03:28:32.884320 | RECORDED  | worker-3     | worker-3-t3     | task=483  | result_id=1526 words=3 chars=15 sha256=d445af807aa1
+2026-12-10 03:28:32.964252 | CLAIMED   | worker-3     | worker-3-t3     | task=488  | Lote 488: dato dato dato dato dato dato 
+2026-12-10 03:28:33.015887 | RECORDED  | worker-3     | worker-3-t1     | task=484  | result_id=1531 words=4 chars=20 sha256=5a87a42ac008
+2026-12-10 03:28:33.112303 | CLAIMED   | worker-3     | worker-3-t1     | task=490  | Lote 490: dato 
+2026-12-10 03:28:33.128149 | RECORDED  | worker-3     | worker-3-t2     | task=487  | result_id=1538 words=7 chars=35 sha256=50449b9350d1
+2026-12-10 03:28:33.193127 | CLAIMED   | worker-3     | worker-3-t2     | task=491  | Lote 491: dato dato 
+2026-12-10 03:28:33.277740 | RECORDED  | worker-3     | worker-3-t3     | task=488  | result_id=1545 words=8 chars=40 sha256=d56d812ebfbd
+2026-12-10 03:28:33.348520 | CLAIMED   | worker-3     | worker-3-t3     | task=494  | Lote 494: dato dato dato dato dato 
+2026-12-10 03:28:33.356884 | RECORDED  | worker-3     | worker-3-t2     | task=491  | result_id=1549 words=4 chars=20 sha256=d721a029963a
+2026-12-10 03:28:33.419938 | CLAIMED   | worker-3     | worker-3-t2     | task=495  | Lote 495: dato dato dato dato dato dato 
+2026-12-10 03:28:33.429217 | RECORDED  | worker-3     | worker-3-t1     | task=490  | result_id=1553 words=3 chars=15 sha256=65b4be13690a
+2026-12-10 03:28:33.495285 | CLAIMED   | worker-3     | worker-3-t1     | task=496  | Lote 496: dato dato dato dato dato dato dato 
+2026-12-10 03:28:33.595623 | RECORDED  | worker-3     | worker-3-t2     | task=495  | result_id=1561 words=8 chars=40 sha256=ce9c0795a164
+2026-12-10 03:28:33.655369 | RECORDED  | worker-3     | worker-3-t3     | task=494  | result_id=1565 words=7 chars=35 sha256=ffc122f02b3e
+2026-12-10 03:28:33.659909 | CLAIMED   | worker-3     | worker-3-t2     | task=498  | Lote 498: dato dato 
+2026-12-10 03:28:33.722300 | CLAIMED   | worker-3     | worker-3-t3     | task=499  | Lote 499: dato dato dato 
+2026-12-10 03:28:33.795344 | RECORDED  | worker-3     | worker-3-t1     | task=496  | result_id=1572 words=9 chars=45 sha256=e642ee4ded4d
+2026-12-10 03:28:33.819228 | RECORDED  | worker-3     | worker-3-t2     | task=498  | result_id=1573 words=4 chars=20 sha256=e044e0cfc054
+2026-12-10 03:28:33.927010 | RECORDED  | worker-3     | worker-3-t3     | task=499  | result_id=1579 words=5 chars=25 sha256=2d29c82a86f3
+2026-12-10 03:28:33.986118 | FINISHED  | worker-3     | main            | task=0    | WorkerReport[workerId=worker-3, processed=314, failed=0, elapsed=PT34.060497284S]

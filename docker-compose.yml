@@ -1,0 +1,85 @@
+# Despliegue: 1 PostgreSQL + 1 inicializador + 5 workers concurrentes.
+# Uso:  podman compose up --build      (o docker compose up --build)
+# Reinicio limpio de la BD:  podman compose down -v
+name: so-lab
+
+x-worker: &worker
+  image: localhost/so-lab-worker:latest
+  build:
+    context: ./worker
+    dockerfile: Containerfile
+  depends_on:
+    db-init:
+      condition: service_completed_successfully
+  volumes:
+    - shared-data:/shared
+  environment: &worker-env
+    DB_URL: jdbc:postgresql://db:5432/lab
+    DB_USER: lab
+    DB_PASSWORD: lab
+    CONCURRENCY_MODE: ${CONCURRENCY_MODE:-SAFE}
+    WORKER_THREADS: 3
+    DB_MAX_CONNECTIONS: 2
+    WORK_MIN_MS: 100
+    WORK_MAX_MS: 300
+    SHARED_DIR: /shared
+
+services:
+  db:
+    image: docker.io/library/postgres:16-alpine
+    container_name: so-lab-db
+    environment:
+      POSTGRES_DB: lab
+      POSTGRES_USER: lab
+      POSTGRES_PASSWORD: lab
+    ports:
+      - "5432:5432"
+    volumes:
+      - pg-data:/var/lib/postgresql/data
+    healthcheck:
+      test: ["CMD-SHELL", "pg_isready -U lab -d lab"]
+      interval: 2s
+      timeout: 3s
+      retries: 20
+
+  db-init:
+    image: docker.io/library/postgres:16-alpine
+    container_name: so-lab-db-init
+    depends_on:
+      db:
+        condition: service_healthy
+    environment:
+      PGPASSWORD: lab
+    volumes:
+      - ./db:/scripts:ro
+    command: ["psql", "-h", "db", "-U", "lab", "-d", "lab",
+              "-v", "ON_ERROR_STOP=1", "-f", "/scripts/init.sql"]
+
+  worker-1:
+    <<: *worker
+    container_name: so-lab-worker-1
+    environment: { <<: *worker-env, WORKER_ID: worker-1 }
+
+  worker-2:
+    <<: *worker
+    container_name: so-lab-worker-2
+    environment: { <<: *worker-env, WORKER_ID: worker-2 }
+
+  worker-3:
+    <<: *worker
+    container_name: so-lab-worker-3
+    environment: { <<: *worker-env, WORKER_ID: worker-3 }
+
+  worker-4:
+    <<: *worker
+    container_name: so-lab-worker-4
+    environment: { <<: *worker-env, WORKER_ID: worker-4 }
+
+  worker-5:
+    <<: *worker
+    container_name: so-lab-worker-5
+    environment: { <<: *worker-env, WORKER_ID: worker-5 }
+
+volumes:
+  pg-data:
+  shared-data:

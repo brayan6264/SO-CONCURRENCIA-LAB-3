@@ -1,0 +1,33 @@
+### Locks y sesiones activas, captura 1
+ pid | application_name | state | wait_event_type | query 
+-----+------------------+-------+-----------------+-------
+(0 rows)
+
+ locktype | mode | granted | pid | advisory_key | relname 
+----------+------+---------+-----+--------------+---------
+(0 rows)
+
+### Locks y sesiones activas, captura 2
+ pid | application_name | state  | wait_event_type |                          query                           
+-----+------------------+--------+-----------------+----------------------------------------------------------
+ 827 | worker-2         | active |                 | INSERT INTO result (input_id, worker_identifier, result)+
+     |                  |        |                 | VALUES ($1, $
+(1 row)
+
+   locktype    |       mode       | granted | pid | advisory_key | relname 
+---------------+------------------+---------+-----+--------------+---------
+ relation      | RowShareLock     | t       | 827 |              | input
+ relation      | RowExclusiveLock | t       | 827 |              | input
+ relation      | RowExclusiveLock | t       | 827 |              | result
+ transactionid | ExclusiveLock    | t       | 827 |              | 
+(4 rows)
+
+### Locks y sesiones activas, captura 3
+ pid | application_name | state | wait_event_type | query 
+-----+------------------+-------+-----------------+-------
+(0 rows)
+
+ locktype | mode | granted | pid | advisory_key | relname 
+----------+------+---------+-----+--------------+---------
+(0 rows)
+

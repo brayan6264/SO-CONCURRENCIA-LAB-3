@@ -1,0 +1,157 @@
+﻿podman : [4m>>>> Executing external compose provider 
+"C:\\Users\\user\\AppData\\Roaming\\Python\\Python310\\Scripts\\podman-compose.exe". Please see podman-compose(1) for 
+how to disable this message. <<<<
+En C:\Users\user\Downloads\SO LAB #3\scripts\run-evidence.ps1: 50 Carácter: 5
++     podman compose build *> (Join-Path $Out 'build.log')
++     ~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~~
+    + CategoryInfo          : NotSpecified: ([4m>>>> Execut...s message. <<<<:String) [], RemoteException
+    + FullyQualifiedErrorId : NativeCommandError
+ 
+
+[1/2] STEP 1/6: FROM docker.io/library/maven:3.9-eclipse-temurin-21 AS build
+[1/2] STEP 1/6: FROM docker.io/library/maven:3.9-eclipse-temurin-21 AS build
+[1/2] STEP 1/6: FROM docker.io/library/maven:3.9-eclipse-temurin-21 AS build
+[1/2] STEP 1/6: FROM docker.io/library/maven:3.9-eclipse-temurin-21 AS build
+[1/2] STEP 1/6: FROM docker.io/library/maven:3.9-eclipse-temurin-21 AS build
+[1/2] STEP 2/6: WORKDIR /app
+--> Using cache b3edaa4dfff0b5398718951163c70c288b004a5ceb33109d2fecd2c9284fe997
+--> b3edaa4dfff0
+[1/2] STEP 3/6: COPY pom.xml .
+[1/2] STEP 2/6: WORKDIR /app
+[1/2] STEP 2/6: WORKDIR /app
+[1/2] STEP 2/6: WORKDIR /app
+--> Using cache b3edaa4dfff0b5398718951163c70c288b004a5ceb33109d2fecd2c9284fe997
+--> b3edaa4dfff0
+--> Using cache b3edaa4dfff0b5398718951163c70c288b004a5ceb33109d2fecd2c9284fe997
+--> b3edaa4dfff0
+--> Using cache b3edaa4dfff0b5398718951163c70c288b004a5ceb33109d2fecd2c9284fe997
+--> b3edaa4dfff0
+[1/2] STEP 2/6: WORKDIR /app
+[1/2] STEP 3/6: COPY pom.xml .
+[1/2] STEP 3/6: COPY pom.xml .
+[1/2] STEP 3/6: COPY pom.xml .
+--> Using cache b3edaa4dfff0b5398718951163c70c288b004a5ceb33109d2fecd2c9284fe997
+--> b3edaa4dfff0
+[1/2] STEP 3/6: COPY pom.xml .
+--> Using cache 5244559802097576d5155bb32298b781a251c8d05faade729e6d0902310c159b
+--> 524455980209
+[1/2] STEP 4/6: RUN mvn -B -q dependency:go-offline
+--> Using cache 0291129f6725a62e79b278f5a1fa1f93e61ae5aefde80812c2ae5e50d14727e2
+--> 0291129f6725
+[1/2] STEP 5/6: COPY src ./src
+--> Using cache 5244559802097576d5155bb32298b781a251c8d05faade729e6d0902310c159b
+--> 524455980209
+--> Using cache 5244559802097576d5155bb32298b781a251c8d05faade729e6d0902310c159b
+--> 524455980209
+--> Using cache 5244559802097576d5155bb32298b781a251c8d05faade729e6d0902310c159b
+--> 524455980209
+[1/2] STEP 4/6: RUN mvn -B -q dependency:go-offline
+--> Using cache 0291129f6725a62e79b278f5a1fa1f93e61ae5aefde80812c2ae5e50d14727e2
+--> 0291129f6725
+[1/2] STEP 4/6: RUN mvn -B -q dependency:go-offline
+--> Using cache 0291129f6725a62e79b278f5a1fa1f93e61ae5aefde80812c2ae5e50d14727e2
+--> 0291129f6725
+[1/2] STEP 4/6: RUN mvn -B -q dependency:go-offline
+--> Using cache 0291129f6725a62e79b278f5a1fa1f93e61ae5aefde80812c2ae5e50d14727e2
+--> 0291129f6725
+[1/2] STEP 5/6: COPY src ./src
+[1/2] STEP 5/6: COPY src ./src
+[1/2] STEP 5/6: COPY src ./src
+--> Using cache 5244559802097576d5155bb32298b781a251c8d05faade729e6d0902310c159b
+--> 524455980209
+[1/2] STEP 4/6: RUN mvn -B -q dependency:go-offline
+--> Using cache 0291129f6725a62e79b278f5a1fa1f93e61ae5aefde80812c2ae5e50d14727e2
+--> 0291129f6725
+[1/2] STEP 5/6: COPY src ./src
+--> 0b65931cf7e9
+--> e9e52167afd5
+[1/2] STEP 6/6: RUN mvn -B -q package
+[1/2] STEP 6/6: RUN mvn -B -q package
+--> 1867148bb17c
+[1/2] STEP 6/6: RUN mvn -B -q package
+--> a91e61ed2580
+[1/2] STEP 6/6: RUN mvn -B -q package
+--> Using cache a91e61ed25804f365d2b4aebe9dd341a1c7bd7814c4d8d7fd7ef7dd62dd34be6
+--> a91e61ed2580
+[1/2] STEP 6/6: RUN mvn -B -q package
+--> cb9167faac72
+[2/2] STEP 1/6: FROM docker.io/library/eclipse-temurin:21-jre
+--> 15249227a270
+[2/2] STEP 1/6: FROM docker.io/library/eclipse-temurin:21-jre
+--> 533754de5078
+[2/2] STEP 1/6: FROM docker.io/library/eclipse-temurin:21-jre
+--> 30d85b661733
+[2/2] STEP 1/6: FROM docker.io/library/eclipse-temurin:21-jre
+[2/2] STEP 2/6: WORKDIR /app
+--> Using cache 7157162e7a5922f0c7f9c8c55a80eee37b9231e760399d3faab012adb433a0cd
+--> 7157162e7a59
+--> 0277126b08af
+[2/2] STEP 3/6: COPY --from=build /app/target/worker.jar /app/worker.jar
+[2/2] STEP 1/6: FROM docker.io/library/eclipse-temurin:21-jre
+--> 12bc3e85187a
+[2/2] STEP 4/6: RUN mkdir -p /shared && chmod 777 /shared
+[2/2] STEP 2/6: WORKDIR /app
+--> Using cache 7157162e7a5922f0c7f9c8c55a80eee37b9231e760399d3faab012adb433a0cd
+--> 7157162e7a59
+[2/2] STEP 3/6: COPY --from=build /app/target/worker.jar /app/worker.jar
+[2/2] STEP 2/6: WORKDIR /app
+--> Using cache 7157162e7a5922f0c7f9c8c55a80eee37b9231e760399d3faab012adb433a0cd
+--> 7157162e7a59
+[2/2] STEP 3/6: COPY --from=build /app/target/worker.jar /app/worker.jar
+--> 8fa25f39e37c
+[2/2] STEP 2/6: WORKDIR /app
+[2/2] STEP 4/6: RUN mkdir -p /shared && chmod 777 /shared
+[2/2] STEP 2/6: WORKDIR /app
+--> Using cache 7157162e7a5922f0c7f9c8c55a80eee37b9231e760399d3faab012adb433a0cd
+--> 7157162e7a59
+[2/2] STEP 3/6: COPY --from=build /app/target/worker.jar /app/worker.jar
+--> Using cache 7157162e7a5922f0c7f9c8c55a80eee37b9231e760399d3faab012adb433a0cd
+--> 7157162e7a59
+--> 9ef3c9a37cc0
+[2/2] STEP 5/6: USER 1000
+[2/2] STEP 3/6: COPY --from=build /app/target/worker.jar /app/worker.jar
+--> e8e5f3a8612d
+[2/2] STEP 6/6: ENTRYPOINT ["java", "-jar", "/app/worker.jar"]
+[2/2] COMMIT localhost/so-lab-worker:latest
+--> fa089757e7f7
+[2/2] STEP 4/6: RUN mkdir -p /shared && chmod 777 /shared
+--> b9f46f7a7ca9
+Successfully tagged localhost/so-lab-worker:latest
+b9f46f7a7ca9f2c4ab524e4493577ef282edf234c1d7607830f0ad700709a110
+--> 5d4cf5bf8a27
+[2/2] STEP 4/6: RUN mkdir -p /shared && chmod 777 /shared
+--> 8fa9649a29c6
+--> 8a9f680dd092
+[2/2] STEP 4/6: RUN mkdir -p /shared && chmod 777 /shared
+[2/2] STEP 5/6: USER 1000
+--> 5d9e059ce954
+[2/2] STEP 6/6: ENTRYPOINT ["java", "-jar", "/app/worker.jar"]
+[2/2] COMMIT localhost/so-lab-worker:latest
+--> 886e9c8ff75c
+Successfully tagged localhost/so-lab-worker:latest
+--> d17b2d11b0c1
+886e9c8ff75c5646a8d8539fa25c6811288bd4c65a6f1d0b4e009455ec0608a5
+[2/2] STEP 5/6: USER 1000
+--> 903746b8438f
+[2/2] STEP 6/6: ENTRYPOINT ["java", "-jar", "/app/worker.jar"]
+--> 0a836249a055
+[2/2] STEP 5/6: USER 1000
+[2/2] COMMIT localhost/so-lab-worker:latest
+--> fab1dfc42727
+--> 7cf75196cab9
+--> 8c7eebd82e4e
+Successfully tagged localhost/so-lab-worker:latest
+[2/2] STEP 6/6: ENTRYPOINT ["java", "-jar", "/app/worker.jar"]
+[2/2] STEP 5/6: USER 1000
+[2/2] COMMIT localhost/so-lab-worker:latest
+fab1dfc427279946620d15a7c7dfd286b6c7aa6c06a9ea3004398ea4989465e0
+--> e51414b60ed0
+Successfully tagged localhost/so-lab-worker:latest
+--> 328adb9133c5
+[2/2] STEP 6/6: ENTRYPOINT ["java", "-jar", "/app/worker.jar"]
+e51414b60ed080fd900fc8d10872cf560be324e3c3888121fec5d9e17b81ce39
+[2/2] COMMIT localhost/so-lab-worker:latest
+--> 05c3fa00ab13
+Successfully tagged localhost/so-lab-worker:latest
+05c3fa00ab13f3cddc4653272718df4c26ed6c4ecefa58c52b3dc89ffadfd3d9
+[0m

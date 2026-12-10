@@ -1,0 +1,66 @@
+﻿1) Estado final de la tabla input (todo debe quedar processed)
+  status   | count 
+-----------+-------
+ processed |   500
+
+2) Reparto del trabajo entre contenedores
+ worker_identifier | resultados |     primera_insercion      |      ultima_insercion      
+-------------------+------------+----------------------------+----------------------------
+ worker-1          |        103 | 2026-12-10 03:29:46.554861 | 2026-12-10 03:29:56.629102
+ worker-2          |        100 | 2026-12-10 03:29:47.060262 | 2026-12-10 03:29:56.704471
+ worker-3          |        105 | 2026-12-10 03:29:47.28179  | 2026-12-10 03:29:56.796911
+ worker-4          |         99 | 2026-12-10 03:29:47.527029 | 2026-12-10 03:29:56.870122
+ worker-5          |         93 | 2026-12-10 03:29:47.89406  | 2026-12-10 03:29:56.755564
+
+3) Duplicados: input procesado mas de una vez (debe estar vacio en SAFE)
+ input_id | veces | workers 
+----------+-------+---------
+
+4) Registros perdidos: input sin resultado (debe estar vacio)
+ id 
+----
+
+5) Ids autoincrementales: unicos y contiguos
+ filas | ids_unicos | id_min | id_max 
+-------+------------+--------+--------
+   500 |        500 |      1 |    500
+
+6) Contador global (advisory lock) vs filas reales: deben coincidir
+ contador_global | filas_result | actualizaciones_perdidas 
+-----------------+--------------+--------------------------
+             500 |          500 |                        0
+
+7) Inserciones intercaladas: primeras 25 por orden de id
+ id | input_id | worker_identifier |            date            
+----+----------+-------------------+----------------------------
+  1 |        1 | worker-1          | 2026-12-10 03:29:46.554861
+  2 |        2 | worker-1          | 2026-12-10 03:29:46.649095
+  3 |        3 | worker-1          | 2026-12-10 03:29:46.684512
+  4 |        4 | worker-1          | 2026-12-10 03:29:46.926021
+  5 |        9 | worker-1          | 2026-12-10 03:29:47.041051
+  6 |        7 | worker-1          | 2026-12-10 03:29:47.059144
+  7 |        6 | worker-2          | 2026-12-10 03:29:47.060262
+  8 |        5 | worker-2          | 2026-12-10 03:29:47.12148
+  9 |        8 | worker-2          | 2026-12-10 03:29:47.192318
+ 10 |       11 | worker-3          | 2026-12-10 03:29:47.28179
+ 11 |       13 | worker-3          | 2026-12-10 03:29:47.365947
+ 12 |       10 | worker-3          | 2026-12-10 03:29:47.381571
+ 13 |       12 | worker-1          | 2026-12-10 03:29:47.381618
+ 14 |       17 | worker-2          | 2026-12-10 03:29:47.489684
+ 15 |       15 | worker-1          | 2026-12-10 03:29:47.492328
+ 16 |       14 | worker-2          | 2026-12-10 03:29:47.499142
+ 17 |       20 | worker-4          | 2026-12-10 03:29:47.527029
+ 18 |       18 | worker-2          | 2026-12-10 03:29:47.527406
+ 19 |       21 | worker-3          | 2026-12-10 03:29:47.563223
+ 20 |       16 | worker-1          | 2026-12-10 03:29:47.568852
+ 21 |       23 | worker-3          | 2026-12-10 03:29:47.654662
+ 22 |       22 | worker-4          | 2026-12-10 03:29:47.682901
+ 23 |       19 | worker-4          | 2026-12-10 03:29:47.691324
+ 24 |       25 | worker-3          | 2026-12-10 03:29:47.723992
+ 25 |       28 | worker-1          | 2026-12-10 03:29:47.756782
+
+8) Solapamiento temporal: ventana de actividad comun a los 5 workers
+    todos_activos_desde    |    todos_activos_hasta     
+---------------------------+----------------------------
+ 2026-12-10 03:29:47.89406 | 2026-12-10 03:29:56.629102
+
