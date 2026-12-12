@@ -1,50 +1,50 @@
-### Workers creados, aun detenidos (22:29:45.144)
+### Workers creados, aun detenidos (20:12:25.375)
 NAMES            STATUS                     CREATED AT
-so-lab-db        Up 21 seconds (healthy)    2026-12-09 22:29:22.319943069 -0500 -05
-so-lab-db-init   Exited (0) 14 seconds ago  2026-12-09 22:29:23.468617949 -0500 -05
-so-lab-worker-1  Created                    2026-12-09 22:29:38.779717883 -0500 -05
-so-lab-worker-2  Created                    2026-12-09 22:29:40.324413479 -0500 -05
-so-lab-worker-3  Created                    2026-12-09 22:29:41.78614328 -0500 -05
-so-lab-worker-4  Created                    2026-12-09 22:29:43.189763922 -0500 -05
-so-lab-worker-5  Created                    2026-12-09 22:29:44.604837016 -0500 -05
+so-lab-db        Up 15 seconds (healthy)    2026-12-11 20:12:09.208429073 -0500 -05
+so-lab-db-init   Exited (0) 11 seconds ago  2026-12-11 20:12:09.973719805 -0500 -05
+so-lab-worker-1  Created                    2026-12-11 20:12:19.949258445 -0500 -05
+so-lab-worker-2  Created                    2026-12-11 20:12:21.273406458 -0500 -05
+so-lab-worker-3  Created                    2026-12-11 20:12:22.424492514 -0500 -05
+so-lab-worker-4  Created                    2026-12-11 20:12:23.643560505 -0500 -05
+so-lab-worker-5  Created                    2026-12-11 20:12:24.861099026 -0500 -05
 
-### Ejecucion concurrente, captura 1 (22:29:49.448)
+### Ejecucion concurrente, captura 1 (20:12:30.419)
 NAMES            STATUS                     CREATED AT
-so-lab-db        Up 25 seconds (healthy)    2026-12-09 22:29:22.319943069 -0500 -05
-so-lab-db-init   Exited (0) 18 seconds ago  2026-12-09 22:29:23.468617949 -0500 -05
-so-lab-worker-1  Up 4 seconds               2026-12-09 22:29:38.779717883 -0500 -05
-so-lab-worker-2  Up 4 seconds               2026-12-09 22:29:40.324413479 -0500 -05
-so-lab-worker-3  Up 3 seconds               2026-12-09 22:29:41.78614328 -0500 -05
-so-lab-worker-4  Up 3 seconds               2026-12-09 22:29:43.189763922 -0500 -05
-so-lab-worker-5  Up 3 seconds               2026-12-09 22:29:44.604837016 -0500 -05
+so-lab-db        Up 20 seconds (healthy)    2026-12-11 20:12:09.208429073 -0500 -05
+so-lab-db-init   Exited (0) 16 seconds ago  2026-12-11 20:12:09.973719805 -0500 -05
+so-lab-worker-1  Up 4 seconds               2026-12-11 20:12:19.949258445 -0500 -05
+so-lab-worker-2  Up 4 seconds               2026-12-11 20:12:21.273406458 -0500 -05
+so-lab-worker-3  Up 4 seconds               2026-12-11 20:12:22.424492514 -0500 -05
+so-lab-worker-4  Up 3 seconds               2026-12-11 20:12:23.643560505 -0500 -05
+so-lab-worker-5  Up 3 seconds               2026-12-11 20:12:24.861099026 -0500 -05
 
-### Ejecucion concurrente, captura 2 (22:29:53.243)
+### Ejecucion concurrente, captura 2 (20:12:34.734)
 NAMES            STATUS                     CREATED AT
-so-lab-db        Up 29 seconds (healthy)    2026-12-09 22:29:22.319943069 -0500 -05
-so-lab-db-init   Exited (0) 22 seconds ago  2026-12-09 22:29:23.468617949 -0500 -05
-so-lab-worker-1  Up 8 seconds               2026-12-09 22:29:38.779717883 -0500 -05
-so-lab-worker-2  Up 8 seconds               2026-12-09 22:29:40.324413479 -0500 -05
-so-lab-worker-3  Up 7 seconds               2026-12-09 22:29:41.78614328 -0500 -05
-so-lab-worker-4  Up 7 seconds               2026-12-09 22:29:43.189763922 -0500 -05
-so-lab-worker-5  Up 7 seconds               2026-12-09 22:29:44.604837016 -0500 -05
+so-lab-db        Up 24 seconds (healthy)    2026-12-11 20:12:09.208429073 -0500 -05
+so-lab-db-init   Exited (0) 20 seconds ago  2026-12-11 20:12:09.973719805 -0500 -05
+so-lab-worker-1  Up 8 seconds               2026-12-11 20:12:19.949258445 -0500 -05
+so-lab-worker-2  Up 8 seconds               2026-12-11 20:12:21.273406458 -0500 -05
+so-lab-worker-3  Up 8 seconds               2026-12-11 20:12:22.424492514 -0500 -05
+so-lab-worker-4  Up 7 seconds               2026-12-11 20:12:23.643560505 -0500 -05
+so-lab-worker-5  Up 7 seconds               2026-12-11 20:12:24.861099026 -0500 -05
 
-### Ejecucion concurrente, captura 3 (22:29:57.400)
-NAMES            STATUS                             CREATED AT
-so-lab-db        Up 33 seconds (healthy)            2026-12-09 22:29:22.319943069 -0500 -05
-so-lab-db-init   Exited (0) 26 seconds ago          2026-12-09 22:29:23.468617949 -0500 -05
-so-lab-worker-1  Exited (0) 1 second ago            2026-12-09 22:29:38.779717883 -0500 -05
-so-lab-worker-2  Exited (0) 1 second ago            2026-12-09 22:29:40.324413479 -0500 -05
-so-lab-worker-3  Exited (0) 1 second ago            2026-12-09 22:29:41.78614328 -0500 -05
-so-lab-worker-4  Exited (0) Less than a second ago  2026-12-09 22:29:43.189763922 -0500 -05
-so-lab-worker-5  Exited (0) 1 second ago            2026-12-09 22:29:44.604837016 -0500 -05
-
-### Workers finalizados (codigos de salida: 0,0,0,0,0) (22:29:59.396)
+### Ejecucion concurrente, captura 3 (20:12:38.399)
 NAMES            STATUS                     CREATED AT
-so-lab-db        Up 35 seconds (healthy)    2026-12-09 22:29:22.319943069 -0500 -05
-so-lab-db-init   Exited (0) 28 seconds ago  2026-12-09 22:29:23.468617949 -0500 -05
-so-lab-worker-1  Exited (0) 3 seconds ago   2026-12-09 22:29:38.779717883 -0500 -05
-so-lab-worker-2  Exited (0) 3 seconds ago   2026-12-09 22:29:40.324413479 -0500 -05
-so-lab-worker-3  Exited (0) 3 seconds ago   2026-12-09 22:29:41.78614328 -0500 -05
-so-lab-worker-4  Exited (0) 2 seconds ago   2026-12-09 22:29:43.189763922 -0500 -05
-so-lab-worker-5  Exited (0) 3 seconds ago   2026-12-09 22:29:44.604837016 -0500 -05
+so-lab-db        Up 28 seconds (healthy)    2026-12-11 20:12:09.208429073 -0500 -05
+so-lab-db-init   Exited (0) 24 seconds ago  2026-12-11 20:12:09.973719805 -0500 -05
+so-lab-worker-1  Up 12 seconds              2026-12-11 20:12:19.949258445 -0500 -05
+so-lab-worker-2  Up 12 seconds              2026-12-11 20:12:21.273406458 -0500 -05
+so-lab-worker-3  Up 12 seconds              2026-12-11 20:12:22.424492514 -0500 -05
+so-lab-worker-4  Up 11 seconds              2026-12-11 20:12:23.643560505 -0500 -05
+so-lab-worker-5  Up 11 seconds              2026-12-11 20:12:24.861099026 -0500 -05
+
+### Workers finalizados (codigos de salida: 0,0,0,0,0) (20:12:43.647)
+NAMES            STATUS                     CREATED AT
+so-lab-db        Up 33 seconds (healthy)    2026-12-11 20:12:09.208429073 -0500 -05
+so-lab-db-init   Exited (0) 29 seconds ago  2026-12-11 20:12:09.973719805 -0500 -05
+so-lab-worker-1  Exited (0) 1 second ago    2026-12-11 20:12:19.949258445 -0500 -05
+so-lab-worker-2  Exited (0) 1 second ago    2026-12-11 20:12:21.273406458 -0500 -05
+so-lab-worker-3  Exited (0) 1 second ago    2026-12-11 20:12:22.424492514 -0500 -05
+so-lab-worker-4  Exited (0) 1 second ago    2026-12-11 20:12:23.643560505 -0500 -05
+so-lab-worker-5  Exited (0) 1 second ago    2026-12-11 20:12:24.861099026 -0500 -05
 
